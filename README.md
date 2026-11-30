@@ -30,6 +30,11 @@ and its root address sends a visitor on to the portfolio. A page lives at
 | [`asc-logo.html`](asc-logo.html) | Atlantic Sun Control: logo redesign and animation |
 | [`kmi-logo.html`](kmi-logo.html) | KMI: logo and certification badge |
 | [`ziplyft-social.html`](ziplyft-social.html) | Ziplyft at Silk Vision: social media |
+| [`boneal-brochure.html`](boneal-brochure.html) | Boneal: brochure |
+| [`bonedge-brochure.html`](bonedge-brochure.html) | BonEDGE: brochure |
+| [`boneal-wall-graphic.html`](boneal-wall-graphic.html) | Boneal: wall graphic |
+| [`govdatahosting-business-cards.html`](govdatahosting-business-cards.html) | GovDataHosting: business cards and icons |
+| [`silk-vision-brochure.html`](silk-vision-brochure.html) | Silk Vision: LASIK brochure |
 
 Every page opens with the portfolio's page wash, ends on its closing band,
 links back to the grid, and leads on to the next project, in the order above.
