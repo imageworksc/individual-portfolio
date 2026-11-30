@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css?v=14">
-  <link rel="stylesheet" href="css/option-9.css?v=5">
+  <link rel="stylesheet" href="css/option-9.css?v=6">
 </head>
 <body>
 
@@ -22,6 +22,7 @@
     <symbol id="i-arrow-d" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
     <symbol id="i-arrow-cta" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
     <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2"/><path d="M11 18.5h2"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
   </svg>
 
@@ -60,6 +61,10 @@
        frame hands it back. -->
   <div class="o9-stage">
     <div class="iw-wrap">
+      <div class="ip-view" role="group" aria-label="View the site on">
+        <button type="button" class="ip-chip ip-chip--on" data-view="desktop" aria-pressed="true"><svg class="ic ic--sm" aria-hidden="true"><use href="#i-monitor"/></svg>Desktop</button>
+        <button type="button" class="ip-chip" data-view="mobile" aria-pressed="false"><svg class="ic ic--sm" aria-hidden="true"><use href="#i-phone"/></svg>Mobile</button>
+      </div>
         <figure class="ip-live ip-live--stage rv" data-autoscroll>
           <div class="ip-browser">
             <div class="ip-browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="ip-browser__url">masondixonveter.com</span></div>
@@ -499,6 +504,6 @@ initHeaderScrollState();<\/script> </body> </html></script>
   <!-- /BUILD:masondixon -->
 
 
-  <script src="js/app.js?v=20"></script>
+  <script src="js/app.js?v=21"></script>
 </body>
 </html>

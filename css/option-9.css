@@ -17,6 +17,12 @@
 /* a project with more than one page shows each in its own frame, one
    under the other */
 .o9-stage .ip-live + .ip-live { margin-top: clamp(32px, 4vw, 48px); }
+/* desktop or mobile: the two chips over the stage, and the stage held to a
+   phone's width when mobile is on (app.js, VIEW) */
+.ip-view { display: flex; justify-content: center; gap: 6px; margin-bottom: 18px; }
+.ip-view .ip-chip { border: 0; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.ip-view .ip-chip:not(.ip-chip--on):hover { color: var(--navy); background: rgba(20,60,102,.07); }
+.o9-stage.is-mobile .ip-live { max-width: 420px; margin-inline: auto; }
 /* room under the stage before the closing band */
 .o9-stage + .iw-cta { margin-top: var(--section); }
 

@@ -1,5 +1,5 @@
 /* ImageWorks Creative — Individual portfolio page
-   Six small behaviours shared by every option. Nothing here writes a style;
+   Small behaviours shared by every page. Nothing here writes a style;
    it only marks state, and css/styles.css decides what the marks mean. The
    exceptions are measurements, which depend on what has rendered and so
    cannot be known ahead of time: the headline's size when two lines will
@@ -13,6 +13,7 @@
      LIVE       a project's build in a frame: the whole page drifting, or one
                 section held still
      CAROUSEL   a row of slides, stepped by arrows, with a counter
+     VIEW       desktop or mobile: the live frames at a phone's width
      BOOT
 
    Each part looks for what it needs and stands down if the page has none of
@@ -460,6 +461,42 @@
     }
   };
 
+  /* ===== VIEW =====
+     Desktop or mobile: two chips over the stage. Mobile narrows the stage
+     to a phone's width; the live frames then lay the build out at a
+     phone's width on their next fit (see LIVE), which a resize asks for.
+     Each build is reloaded at its new width, since a site sets some things
+     up only when it loads — a menu that hides off-screen on a phone would
+     otherwise slide away in view, a carousel keep its desktop measure. */
+  const views = () => {
+    const chips = [...document.querySelectorAll("[data-view]")];
+    if (!chips.length) return;
+    const stages = [...document.querySelectorAll(".o9-stage")];
+    for (const chip of chips) {
+      chip.addEventListener("click", () => {
+        const mobile = chip.dataset.view === "mobile";
+        for (const c of chips) {
+          const on = c.dataset.view === chip.dataset.view;
+          c.classList.toggle("ip-chip--on", on);
+          c.setAttribute("aria-pressed", String(on));
+        }
+        const changed = stages.filter((s) => s.classList.contains("is-mobile") !== mobile);
+        for (const s of changed) s.classList.toggle("is-mobile", mobile);
+        window.dispatchEvent(new Event("resize"));
+        // reload once the frames have their new width (LIVE fits 120ms after
+        // a resize), so each build loads at the width it will be seen at
+        setTimeout(() => {
+          for (const s of changed) {
+            for (const iframe of s.querySelectorAll("iframe")) {
+              if (!iframe.srcdoc) continue;
+              try { iframe.contentWindow.location.reload(); } catch { /* not ours to reload */ }
+            }
+          }
+        }, 200);
+      });
+    }
+  };
+
   /* ===== BOOT ===== */
   const boot = () => {
     watchTitles();
@@ -468,6 +505,7 @@
     scrollspy();
     live();
     carousels();
+    views();
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
