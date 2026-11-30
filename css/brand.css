@@ -1,0 +1,132 @@
+/* Brand — the branding project pages
+   For a logo or a campaign, with titles only, after option 7. The work opens
+   on the stage — the mark on white and on the brand's dark, or the pieces
+   side by side — then its versions, the boards or the pieces each on their
+   own, and the palette beside the type. Each block is named by one eyebrow,
+   and moves only as the portfolio does: the stage rises with the hero,
+   blocks come up as they enter, and frames lift under the pointer.
+
+     BRANDS      each client's colours, set once on <body>
+     STAGE       the mark on white and on the brand's dark, and the stripe
+     LABEL       a block's only text
+     LOGOS       the versions, each on its own ground
+     BOARDS      presentation boards, opened full size
+     ADS         a campaign's pieces, three to a row
+     PALETTE     the client's colours beside the type specimen
+     RESPONSIVE  where the grids fold
+
+   A client's colours and faces are the project's, not the portfolio's, so
+   they live here and not in the shared tokens. */
+
+/* ===== BRANDS =====
+   --br-dark   the dark ground the reversed mark sits on
+   --br-1..3   the stripe under the stage, in order */
+.br--crown { --br-dark: #0b0b0b; --br-1: #fd673d; --br-2: #fff; --br-3: #0b0b0b; }
+.br--silk  { --br-dark: #013559; --br-1: #005894; --br-2: #8b9da1; --br-3: #800080; }
+.br--wssa  { --br-dark: #233146; --br-1: #233146; --br-2: #fff; --br-3: #f0981f; }
+
+/* ===== STAGE ===== */
+.br-stage { padding: 8px 24px 0; }
+.br-hero {
+  position: relative; display: grid; grid-template-columns: 1fr 1fr;
+  border-radius: var(--r-card); overflow: hidden;
+  box-shadow: inset 0 0 0 1px rgba(20,60,102,.06), 0 24px 60px rgba(9,40,80,.12);
+  animation: iwRise .7s var(--ease-out) both; animation-delay: .2s;
+}
+.br-hero__panel { display: grid; place-items: center; aspect-ratio: 1 / .62; padding: 8%; }
+.br-hero__panel--light { background: #fff; }
+.br-hero__panel--dark { background: var(--br-dark); }
+.br-hero__panel img { width: 80%; height: auto; }
+.br-hero__stripe { position: absolute; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 2fr 1fr 2fr; height: 8px; }
+.br-hero__stripe i:nth-child(1) { background: var(--br-1); }
+.br-hero__stripe i:nth-child(2) { background: var(--br-2); }
+.br-hero__stripe i:nth-child(3) { background: var(--br-3); }
+
+/* a campaign opens on three of its pieces instead */
+.br-hero--ads { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
+.br-hero--ads img { width: 100%; height: auto; display: block; }
+
+/* the all-white version of a mark that ships only in colour */
+.br-white { filter: brightness(0) invert(1); }
+
+/* ===== LABEL =====
+   One small label, centred — the eyebrow, and nothing under it. */
+.br-label { display: flex; justify-content: center; margin-bottom: clamp(20px, 3vw, 32px); }
+.br-label .ip-eyebrow { margin: 0; }
+.br-label--light .ip-eyebrow { color: rgba(226,238,252,.82); }
+
+/* ===== LOGOS ===== */
+.br-logos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); }
+.br-logos--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; margin: 0 auto; }
+.br-logo {
+  display: grid; place-items: center; aspect-ratio: 4 / 3; padding: 11%;
+  border-radius: var(--r-card); box-shadow: var(--shadow-card);
+  transition: transform .28s cubic-bezier(.2,.7,.3,1), box-shadow .28s ease;
+}
+.br-logo:hover { transform: translateY(-6px); box-shadow: var(--shadow-card-hover); }
+.br-logo img { width: 100%; height: auto; max-height: 100%; }
+.br-logo--symbol { aspect-ratio: 1; padding: 26%; }
+.br-logo--white { background: #fff; box-shadow: inset 0 0 0 1px var(--line), var(--shadow-card); }
+.br-logo--mist { background: #eef0f3; }
+.br-logo--dark { background: var(--br-dark); }
+.br-logo--c1 { background: var(--br-1); }
+.br-logo--c3 { background: var(--br-3); }
+.br-logos figure { margin: 0; }
+.br-logos figcaption { text-align: center; padding: 14px 0 0; font-size: var(--step-sm); font-weight: 600; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .br-logo:hover { transform: none; } }
+
+/* ===== DEEP =====
+   The portfolio's own blue — the closing band's gradient — with the same
+   dot grid. */
+.br-deep { position: relative; overflow: hidden; background: var(--cta-band); }
+.br-deep::before { content: ''; position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px); background-size: 24px 24px; }
+.br-deep .iw-wrap { position: relative; }
+.br-deep .ip-shot__frame { box-shadow: 0 24px 60px rgba(0,0,0,.25); }
+.br-deep .ip-shot__frame:hover { box-shadow: 0 30px 70px rgba(0,0,0,.32); }
+.br-deep .ip-shot figcaption { color: rgba(226,238,252,.82); }
+
+/* ===== BOARDS ===== */
+.br-boards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
+.br-boards .span-2 { grid-column: 1 / -1; }
+
+/* ===== ADS ===== */
+.br-ads { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
+.br-ads + .br-label { margin-top: clamp(40px, 5vw, 64px); }
+
+/* ===== PALETTE ===== */
+.br-brand { align-items: stretch; }
+.br-brand--solo { grid-template-columns: 1fr; }
+.br-swatches { grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }
+.br-swatches .ip-swatch { display: flex; flex-direction: column; }
+.br-swatches .ip-swatch i { flex: 1; min-height: 140px; }
+.br-sw-crown-orange { background: #fd673d; }
+.br-sw-crown-ink { background: #0b0b0b; }
+.br-sw-white { background: #fff; }
+.br-sw-silk-blue { background: #005894; }
+.br-sw-silk-navy { background: #013559; }
+.br-sw-silk-plum { background: #800080; }
+.br-sw-silk-grey { background: #8b9da1; }
+.br-sw-wssa-navy { background: #233146; }
+.br-sw-wssa-orange { background: #f0981f; }
+
+/* the shared specimen card, set in the client's face (Inter is shared) */
+.ip-type--poppins .ip-type__aa, .ip-type--poppins .ip-type__weights { font-family: 'Poppins', system-ui, sans-serif; }
+.br-type .ip-type__aa { font-size: clamp(72px, 8vw, 104px); color: var(--br-dark); }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1100px) {
+  .br-logos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .br-stage { padding: 8px 16px 0; }
+  /* the two grounds stack, so the mark keeps its size on a phone */
+  .br-hero { grid-template-columns: 1fr; }
+  .br-hero__panel img { width: 70%; }
+  .br-hero--ads { grid-template-columns: 1fr; }
+  .br-hero__stripe { height: 6px; }
+  .br-logos { gap: 16px; }
+  .br-boards, .br-ads { grid-template-columns: 1fr; gap: 16px; }
+  .br-swatches { gap: 12px; }
+  .br-swatches .ip-swatch i { min-height: 96px; }
+}
+@media (prefers-reduced-motion: reduce) { .br-hero { animation: none; } }

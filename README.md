@@ -23,6 +23,10 @@ and its root address sends a visitor on to the portfolio. A page lives at
 | [`barr-group.html`](barr-group.html) | Barr Group |
 | [`wssa.html`](wssa.html) | Wine & Spirits Shippers Association |
 | [`st-michaels.html`](st-michaels.html) | St. Michael's |
+| [`crown-point-logo.html`](crown-point-logo.html) | Crown Point Construction: logo redesign |
+| [`silk-vision-logo.html`](silk-vision-logo.html) | Silk Vision: logo and palette |
+| [`wssa-logo.html`](wssa-logo.html) | WSSA: logo and palette |
+| [`silk-vision-ads.html`](silk-vision-ads.html) | Silk Vision: social ad campaign |
 
 Every page opens with the portfolio's page wash, ends on its closing band,
 links back to the grid, and leads on to the next project, in the order above.
@@ -34,10 +38,13 @@ index.html            sends the root address on to the main portfolio
 *.html                one page per project (the table above)
 css/styles.css        shared: tokens, base, button, wash, chips, card, frames,
                       live frames, carousel, CTA, motion, responsive
-css/option-9.css      the project pages' layout: the stage
+css/option-9.css      the web pages' layout: the stage
+css/brand.css         the branding pages: the mark on white and dark, its
+                      versions, boards, ads, palette and type
 js/app.js             reveal on scroll, the live frames, the carousel
 assets/<project>/site/  the images, fonts and video each embedded build uses
 assets/silkvision/    the same, for Silk Vision's two subpages
+assets/brand/<project>/  the logos, boards and ads the branding pages show
 tools/embed_build.py  bundles a project's build and embeds it in a page (below)
 DESIGN.md             the design contract — every token, primitive and motion value
 ```
