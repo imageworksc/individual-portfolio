@@ -1,160 +1,220 @@
-/* Brand — the branding project pages
-   For a logo or a campaign, with titles only, after option 7. The work opens
-   on the stage — the mark on white and on the brand's dark, or the pieces
-   side by side — then its versions, the boards or the pieces each on their
-   own, and the palette beside the type. Each block is named by one eyebrow,
-   and moves only as the portfolio does: the stage rises with the hero,
-   blocks come up as they enter, and frames lift under the pointer.
+/* Brand — the branding, print and social project pages
+   The work opens on the stage — the mark on white and on the brand's dark,
+   a campaign's pieces side by side, or a printed piece photographed — then
+   its versions or its pieces, each named by one eyebrow, and the palette
+   beside the type. Everything moves only as the portfolio does: the stage
+   rises with the hero, blocks come up as they enter, frames lift under the
+   pointer.
 
-     BRANDS      each client's colours, set once on <body>
-     STAGE       the mark on white and on the brand's dark, and the stripe
-     LABEL       a block's only text
-     LOGOS       the versions, each on its own ground
-     BOARDS      presentation boards, opened full size
-     ADS         a campaign's pieces, three to a row
-     PALETTE     the client's colours beside the type specimen
-     RESPONSIVE  where the grids fold
+     BRANDS     each client's colours, set once on #ip-main
+     BOARD      the stage: the mark on light and dark, or the pieces
+     LABEL      a block's only text
+     LOGOS      the versions, each on its own ground
+     BAND       the portfolio's blue, behind a block of pieces
+     SHOTS      a piece in a frame that opens full size
+     PIECES     a campaign's pieces, two, three or four to a row
+     PRINT      one photographed piece
+     PALETTE    the client's colours beside the type specimen
+     LIGHTBOX   the full-size view
+     RESPONSIVE where the grids fold
 
    A client's colours and faces are the project's, not the portfolio's, so
    they live here and not in the shared tokens. */
 
 /* ===== BRANDS =====
-   --br-dark   the dark ground the reversed mark sits on
-   --br-1..3   the stripe under the stage, in order */
-.br--crown { --br-dark: #0b0b0b; --br-1: #fd673d; --br-2: #fff; --br-3: #0b0b0b; }
-.br--silk  { --br-dark: #013559; --br-1: #005894; --br-2: #8b9da1; --br-3: #800080; }
-.br--wssa  { --br-dark: #233146; --br-1: #233146; --br-2: #fff; --br-3: #f0981f; }
-.br--asc   { --br-dark: #1e2129; --br-1: #e8540a; --br-2: #fff; --br-3: #1e2129; }
-.br--kmi   { --br-dark: #281e69; --br-1: #0e2d8a; --br-2: #fff; --br-3: #f5781e; }
-.br--zip   { --br-dark: #013559; --br-1: #013559; --br-2: #fff; --br-3: #35a7e0; }
+   --ip-brand-dark  the dark ground the reversed mark sits on
+   --ip-brand-1..3  the stripe under the stage, in order */
+.ip-brand--crown { --ip-brand-dark: #0b0b0b; --ip-brand-1: #fd673d; --ip-brand-2: #fff;    --ip-brand-3: #0b0b0b; }
+.ip-brand--silk  { --ip-brand-dark: #013559; --ip-brand-1: #005894; --ip-brand-2: #8b9da1; --ip-brand-3: #800080; }
+.ip-brand--wssa  { --ip-brand-dark: #233146; --ip-brand-1: #233146; --ip-brand-2: #fff;    --ip-brand-3: #f0981f; }
+.ip-brand--asc   { --ip-brand-dark: #1e2129; --ip-brand-1: #e8540a; --ip-brand-2: #fff;    --ip-brand-3: #1e2129; }
+.ip-brand--kmi   { --ip-brand-dark: #281e69; --ip-brand-1: #0e2d8a; --ip-brand-2: #fff;    --ip-brand-3: #f5781e; }
+.ip-brand--zip   { --ip-brand-dark: #013559; --ip-brand-1: #013559; --ip-brand-2: #fff;    --ip-brand-3: #35a7e0; }
+.ip-brand--print { --ip-brand-dark: #143c66; }
 
-/* ===== STAGE ===== */
-.br-stage { padding: 8px 24px 0; }
-.br-hero {
+/* ===== BOARD ===== */
+.ip-board {
   position: relative; display: grid; grid-template-columns: 1fr 1fr;
-  border-radius: var(--r-card); overflow: hidden;
+  overflow: hidden; border-radius: var(--ip-r-card);
   box-shadow: inset 0 0 0 1px rgba(20,60,102,.06), 0 24px 60px rgba(9,40,80,.12);
-  animation: iwRise .7s var(--ease-out) both; animation-delay: .2s;
+  animation: ipRise .7s var(--ip-ease-out) .2s both;
 }
-.br-hero__panel { display: grid; place-items: center; aspect-ratio: 1 / .62; padding: 8%; }
-.br-hero__panel--light { background: #fff; }
-.br-hero__panel--dark { background: var(--br-dark); }
-.br-hero__panel img { width: 80%; height: auto; }
-.br-hero__stripe { position: absolute; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 2fr 1fr 2fr; height: 8px; }
-.br-hero__stripe i:nth-child(1) { background: var(--br-1); }
-.br-hero__stripe i:nth-child(2) { background: var(--br-2); }
-.br-hero__stripe i:nth-child(3) { background: var(--br-3); }
-
+.ip-board__panel { display: grid; place-items: center; aspect-ratio: 1 / .62; padding: 8%; }
+.ip-board__panel--light { background: var(--ip-white); }
+.ip-board__panel--dark { background: var(--ip-brand-dark); }
+.ip-board__panel img { width: 80%; height: auto; }
+.ip-board__stripe {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  display: grid; grid-template-columns: 2fr 1fr 2fr; height: 8px;
+}
+.ip-board__stripe i:nth-child(1) { background: var(--ip-brand-1); }
+.ip-board__stripe i:nth-child(2) { background: var(--ip-brand-2); }
+.ip-board__stripe i:nth-child(3) { background: var(--ip-brand-3); }
 /* a campaign opens on three of its pieces instead */
-.br-hero--ads { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
-.br-hero--ads img { width: 100%; height: auto; display: block; }
+.ip-board--pieces { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ip-board--pieces img { width: 100%; height: auto; }
 
 /* the all-white version of a mark that ships only in colour */
-.br-white { filter: brightness(0) invert(1); }
+.ip-white { filter: brightness(0) invert(1); }
 
 /* ===== LABEL =====
    One small label, centred — the eyebrow, and nothing under it. */
-.br-label { display: flex; justify-content: center; margin-bottom: clamp(20px, 3vw, 32px); }
-.br-label .ip-eyebrow { margin: 0; }
-.br-label--light .ip-eyebrow { color: rgba(226,238,252,.82); }
+.ip-label { display: flex; justify-content: center; margin-bottom: clamp(20px, 3vw, 32px); }
+.ip-label--light .ip-eyebrow { color: rgba(226,238,252,.82); }
 
 /* ===== LOGOS ===== */
-.br-logos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); }
-.br-logos--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; margin: 0 auto; }
-.br-logos--wide { max-width: none; }
-.br-logos--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 900px; margin: 0 auto; }
-.br-logo {
-  --inset: 11%;
+.ip-logos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--ip-gap); }
+.ip-logos--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; margin: 0 auto; }
+.ip-logos--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 900px; margin: 0 auto; }
+.ip-logos--wide { max-width: none; }
+.ip-logos figcaption { padding-top: 14px; text-align: center; font-size: var(--ip-step-sm); font-weight: 600; color: var(--ip-muted); }
+.ip-logo {
+  --ip-inset: 11%;
   position: relative; aspect-ratio: 4 / 3;
-  border-radius: var(--r-card); box-shadow: var(--shadow-card);
-  transition: transform .28s cubic-bezier(.2,.7,.3,1), box-shadow .28s ease;
+  border-radius: var(--ip-r-card); box-shadow: var(--ip-shadow-card);
+  transition: transform .28s var(--ip-ease-slide), box-shadow .28s ease;
 }
-.br-logo:hover { transform: translateY(-6px); box-shadow: var(--shadow-card-hover); }
+.ip-logo:hover { transform: translateY(-6px); box-shadow: var(--ip-shadow-card-hover); }
 /* the mark is laid over the tile, so the tile keeps its shape whatever the
-   mark's, and fits inside the inset — a wide logo meets the sides, a square
-   symbol the top and bottom */
-.br-logo img { position: absolute; inset: var(--inset); width: calc(100% - 2 * var(--inset)); height: calc(100% - 2 * var(--inset)); object-fit: contain; }
-.br-logo--symbol { aspect-ratio: 1; --inset: 18%; }
-.br-logo--white { background: #fff; box-shadow: inset 0 0 0 1px var(--line), var(--shadow-card); }
-.br-logo--mist { background: #eef0f3; }
-.br-logo--dark { background: var(--br-dark); }
-.br-logo--c1 { background: var(--br-1); }
-.br-logo--c3 { background: var(--br-3); }
-.br-logos figure { margin: 0; }
-.br-logos figcaption { text-align: center; padding: 14px 0 0; font-size: var(--step-sm); font-weight: 600; color: var(--muted); }
-@media (prefers-reduced-motion: reduce) { .br-logo:hover { transform: none; } }
+   mark's: a wide logo meets the sides, a square symbol the top and bottom */
+.ip-logo img {
+  position: absolute; inset: var(--ip-inset);
+  width: calc(100% - 2 * var(--ip-inset)); height: calc(100% - 2 * var(--ip-inset));
+  object-fit: contain;
+}
+.ip-logo--symbol { --ip-inset: 18%; aspect-ratio: 1; }
+.ip-logo--white { background: var(--ip-white); box-shadow: inset 0 0 0 1px var(--ip-line), var(--ip-shadow-card); }
+.ip-logo--mist { background: #eef0f3; }
+.ip-logo--dark { background: var(--ip-brand-dark); }
+.ip-logo--c1 { background: var(--ip-brand-1); }
+.ip-logo--c3 { background: var(--ip-brand-3); }
 
-/* ===== DEEP =====
+/* ===== BAND =====
    The portfolio's own blue — the closing band's gradient — with the same
    dot grid. */
-.br-deep { position: relative; overflow: hidden; background: var(--cta-band); }
-.br-deep::before { content: ''; position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px); background-size: 24px 24px; }
-.br-deep .iw-wrap { position: relative; }
-.br-deep .ip-shot__frame { box-shadow: 0 24px 60px rgba(0,0,0,.25); }
-.br-deep .ip-shot__frame:hover { box-shadow: 0 30px 70px rgba(0,0,0,.32); }
-.br-deep .ip-shot figcaption { color: rgba(226,238,252,.82); }
+.ip-band { position: relative; overflow: hidden; background: var(--ip-cta-band); }
+.ip-band::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.ip-band .ip-wrap { position: relative; }
 
-/* ===== BOARDS ===== */
-.br-boards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
-.br-boards .span-2 { grid-column: 1 / -1; }
+/* ===== SHOTS ===== */
+.ip-shot__frame {
+  display: block; width: 100%; padding: 0; border: 0; overflow: hidden;
+  border-radius: var(--ip-r-card); background: var(--ip-card-bg);
+  box-shadow: var(--ip-shadow-card); cursor: zoom-in;
+  transition: transform .28s var(--ip-ease-slide), box-shadow .28s ease;
+}
+.ip-shot__frame:hover { transform: translateY(-6px); box-shadow: var(--ip-shadow-card-hover); }
+.ip-shot__frame img { width: 100%; height: auto; }
+.ip-shot figcaption { padding: 14px 4px 0; font-size: var(--ip-step-sm); font-weight: 600; color: var(--ip-muted); }
+.ip-band .ip-shot__frame { box-shadow: 0 24px 60px rgba(0,0,0,.25); }
+.ip-band .ip-shot__frame:hover { box-shadow: 0 30px 70px rgba(0,0,0,.32); }
+.ip-band .ip-shot figcaption { color: rgba(226,238,252,.82); }
 
-/* ===== ADS ===== */
-.br-ads { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
-.br-ads--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.br-ads--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; margin: 0 auto; }
-.br-ads + .br-label { margin-top: clamp(40px, 5vw, 64px); }
+/* ===== PIECES ===== */
+.ip-pieces { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--ip-gap); }
+.ip-pieces--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.ip-pieces--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; margin: 0 auto; }
+.ip-pieces + .ip-label { margin-top: clamp(40px, 5vw, 64px); }
 
 /* ===== PRINT =====
    One piece, photographed: held to the size the photograph was made at,
    centred, and opened full size like any other shot. */
-.br-print { max-width: 1000px; margin: 0 auto; animation: iwRise .7s var(--ease-out) both; animation-delay: .2s; }
-.br-print .ip-shot__frame { box-shadow: inset 0 0 0 1px rgba(20,60,102,.06), 0 24px 60px rgba(9,40,80,.12); }
-@media (prefers-reduced-motion: reduce) { .br-print { animation: none; } }
-/* room under the stage when the closing band follows it directly */
-.br-stage + .iw-cta { margin-top: var(--section); }
+.ip-print { max-width: 1000px; margin: 0 auto; animation: ipRise .7s var(--ip-ease-out) .2s both; }
+.ip-print .ip-shot__frame { box-shadow: inset 0 0 0 1px rgba(20,60,102,.06), 0 24px 60px rgba(9,40,80,.12); }
 
 /* ===== PALETTE ===== */
-.br-brand { align-items: stretch; }
-.br-brand--solo { grid-template-columns: 1fr; }
-.br-swatches { grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }
-.br-swatches .ip-swatch { display: flex; flex-direction: column; }
-.br-swatches .ip-swatch i { flex: 1; min-height: 140px; }
-.br-sw-crown-orange { background: #fd673d; }
-.br-sw-crown-ink { background: #0b0b0b; }
-.br-sw-white { background: #fff; }
-.br-sw-silk-blue { background: #005894; }
-.br-sw-silk-navy { background: #013559; }
-.br-sw-silk-plum { background: #800080; }
-.br-sw-silk-grey { background: #8b9da1; }
-.br-sw-wssa-navy { background: #233146; }
-.br-sw-wssa-orange { background: #f0981f; }
-.br-sw-asc-orange { background: #e8540a; }
-.br-sw-asc-ink { background: #1e2129; }
-.br-sw-kmi-indigo { background: #281e69; }
-.br-sw-kmi-navy { background: #0e2d8a; }
-.br-sw-kmi-orange { background: #f5781e; }
-.br-sw-zip-sky { background: #35a7e0; }
+.ip-palette { display: grid; grid-template-columns: 1.3fr 1fr; gap: var(--ip-gap); align-items: stretch; }
+.ip-palette--solo { grid-template-columns: 1fr; }
+.ip-swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 14px; }
+.ip-swatch { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--ip-r-card); background: var(--ip-white); box-shadow: var(--ip-shadow-card); }
+.ip-swatch i { display: block; flex: 1; min-height: 140px; }
+.ip-swatch i.is-light { box-shadow: inset 0 0 0 1px rgba(20,60,102,.08); }
+.ip-swatch b { display: block; padding: 10px 12px 2px; font-size: 13px; font-weight: 700; color: var(--ip-navy); }
+.ip-swatch span { display: block; padding: 0 12px 10px; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--ip-muted-2); }
 
-/* the shared specimen card, set in the client's face (Inter is shared) */
-.ip-type--poppins .ip-type__aa, .ip-type--poppins .ip-type__weights { font-family: 'Poppins', system-ui, sans-serif; }
-.ip-type--figtree .ip-type__aa, .ip-type--figtree .ip-type__weights { font-family: 'Figtree', system-ui, sans-serif; }
-.br-type .ip-type__aa { font-size: clamp(72px, 8vw, 104px); color: var(--br-dark); }
+.ip-sw-white        { background: #fff; }
+.ip-sw-crown-orange { background: #fd673d; }
+.ip-sw-crown-ink    { background: #0b0b0b; }
+.ip-sw-silk-blue    { background: #005894; }
+.ip-sw-silk-navy    { background: #013559; }
+.ip-sw-silk-plum    { background: #800080; }
+.ip-sw-silk-grey    { background: #8b9da1; }
+.ip-sw-wssa-navy    { background: #233146; }
+.ip-sw-wssa-orange  { background: #f0981f; }
+.ip-sw-asc-orange   { background: #e8540a; }
+.ip-sw-asc-ink      { background: #1e2129; }
+.ip-sw-kmi-indigo   { background: #281e69; }
+.ip-sw-kmi-navy     { background: #0e2d8a; }
+.ip-sw-kmi-orange   { background: #f5781e; }
+.ip-sw-zip-sky      { background: #35a7e0; }
+
+/* The specimen card shows the client's face only in the specimen and the
+   weights row; the name and the note stay in the portfolio's own face. */
+.ip-type { padding: 24px 26px; border-radius: var(--ip-r-card); background: var(--ip-white); box-shadow: var(--ip-shadow-card); }
+.ip-type__aa { font-size: clamp(72px, 8vw, 104px); line-height: 1; letter-spacing: -.02em; color: var(--ip-brand-dark); }
+.ip-type__name { margin-top: 12px; font-weight: 800; font-size: 20px; letter-spacing: -.3px; color: var(--ip-navy); }
+.ip-type__meta { margin-top: 4px; font-size: var(--ip-step-sm); font-weight: 600; color: var(--ip-muted); }
+.ip-type__weights { display: flex; flex-wrap: wrap; gap: 14px 22px; margin-top: 14px; font-size: 22px; color: var(--ip-ink); }
+.ip-type--inter :is(.ip-type__aa, .ip-type__weights)   { font-family: 'Inter', system-ui, sans-serif; }
+.ip-type--poppins :is(.ip-type__aa, .ip-type__weights) { font-family: 'Poppins', system-ui, sans-serif; }
+.ip-type--figtree :is(.ip-type__aa, .ip-type__weights) { font-family: 'Figtree', system-ui, sans-serif; }
+.ip-fw-300 { font-weight: 300; }
+.ip-fw-400 { font-weight: 400; }
+.ip-fw-500 { font-weight: 500; }
+.ip-fw-600 { font-weight: 600; }
+.ip-fw-700 { font-weight: 700; }
+
+/* ===== LIGHTBOX =====
+   One <dialog>, built by app.js inside #ip-main (so the page's tokens reach
+   it) and opened in the top layer. Sized by inset rather than vw/vh: the
+   large-screen zoom multiplies viewport units, and a 100vw box would run to
+   twice the screen; inset: 0 on a fixed box is the viewport whatever the
+   zoom. */
+.ip-lightbox {
+  position: fixed; inset: 0; width: auto; height: auto; max-width: none; max-height: none;
+  margin: 0; padding: 0; border: 0; background: transparent;
+}
+.ip-lightbox::backdrop { background: rgba(15,46,79,.92); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.ip-lightbox__body { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; padding: 24px; }
+.ip-lightbox__scroll {
+  width: min(92%, 1400px); max-height: 88%; overflow: auto;
+  border-radius: var(--ip-r-card); background: var(--ip-card-bg);
+  box-shadow: 0 20px 60px rgba(0,0,0,.35);
+}
+.ip-lightbox__scroll img { width: 100%; height: auto; }
+.ip-lightbox__close {
+  position: absolute; top: 18px; right: 18px;
+  display: grid; place-items: center; width: 44px; height: 44px;
+  border: 0; border-radius: var(--ip-r);
+  background: rgba(255,255,255,.95); color: var(--ip-navy); cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0,0,0,.25);
+}
+.ip-lightbox__close:hover { color: var(--ip-green); }
+.ip-lightbox__close .ip-ic { width: 20px; height: 20px; stroke-width: 2.4; }
+.ip-lightbox__cap { position: absolute; left: 24px; bottom: 18px; font-size: var(--ip-step-sm); font-weight: 600; color: var(--ip-white); opacity: .9; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ip-board, .ip-print { animation: none; }
+  .ip-logo:hover, .ip-shot__frame:hover { transform: none; }
+}
 
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1100px) {
-  .br-logos, .br-ads--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ip-logos, .ip-pieces--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ip-palette { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
-  .br-stage { padding: 8px 16px 0; }
   /* the two grounds stack, so the mark keeps its size on a phone */
-  .br-hero { grid-template-columns: 1fr; }
-  .br-hero__panel img { width: 70%; }
-  .br-hero--ads { grid-template-columns: 1fr; }
-  .br-hero__stripe { height: 6px; }
-  .br-logos { gap: 16px; }
-  .br-boards, .br-ads, .br-ads--4, .br-ads--2 { grid-template-columns: 1fr; gap: 16px; }
-  .br-logos--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .br-swatches { gap: 12px; }
-  .br-swatches .ip-swatch i { min-height: 96px; }
+  .ip-board, .ip-board--pieces { grid-template-columns: 1fr; }
+  .ip-board__panel img { width: 70%; }
+  .ip-board__stripe { height: 6px; }
+  .ip-logos { gap: 16px; }
+  .ip-logos--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ip-pieces, .ip-pieces--4, .ip-pieces--2 { grid-template-columns: 1fr; gap: 16px; }
+  .ip-swatches { gap: 12px; }
+  .ip-swatch i { min-height: 96px; }
 }
-@media (prefers-reduced-motion: reduce) { .br-hero { animation: none; } }

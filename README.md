@@ -1,28 +1,29 @@
-# Individual portfolio page — ImageWorks Creative
+# Individual portfolio pages — ImageWorks Creative
 
-Interactive project pages for the
+One page per project for the
 [ImageWorks Creative portfolio](https://imageworksc.github.io/portfolio-iwc/),
-set in the portfolio's own type, colour and motion. Each page carries the
-project's own build: the whole homepage drifting down by itself so its scroll
-animations play, and live to the pointer after a click, so its hovers, menus
-and links can be tried.
+set in the portfolio's own type, colour and motion. A website page carries the
+project's own build, running in a frame: the whole homepage drifting down by
+itself so its scroll animations play, live to the pointer after a click, and
+switchable between desktop and mobile. A branding page shows the mark, the
+pieces or the photographed print work, with the palette and type.
 
-The pages are listed on the main portfolio's grid
-(`portfolio-iwc/js/app.js`, `projects`); this site has no list of its own,
-and its root address sends a visitor on to the portfolio. A page lives at
+The pages are listed on the main portfolio's grid (`portfolio-iwc`, built from
+its `works/` folders); this site has no list of its own, and its root address
+sends a visitor on to the portfolio. A page lives at
 `https://imageworksc.github.io/individual-portfolio/<page>.html`.
 
 | Page | Project |
 |---|---|
-| [`option-9.html`](option-9.html) | Crown Point Construction |
-| [`atlantic-sun-control.html`](atlantic-sun-control.html) | Atlantic Sun Control |
-| [`silk-vision.html`](silk-vision.html) | Silk Vision (Ziplyft and entropion subpages) |
-| [`casey-margenau.html`](casey-margenau.html) | Casey Margenau Fine Homes & Estates |
-| [`mason-dixon.html`](mason-dixon.html) | Mason Dixon Animal Emergency Hospital |
-| [`highbrow-magazine.html`](highbrow-magazine.html) | Highbrow Magazine |
-| [`barr-group.html`](barr-group.html) | Barr Group |
-| [`wssa.html`](wssa.html) | Wine & Spirits Shippers Association |
-| [`st-michaels.html`](st-michaels.html) | St. Michael's |
+| [`crown-point.html`](crown-point.html) | Crown Point Construction: homepage |
+| [`atlantic-sun-control.html`](atlantic-sun-control.html) | Atlantic Sun Control: homepage |
+| [`silk-vision.html`](silk-vision.html) | Silk Vision: Ziplyft and entropion subpages |
+| [`casey-margenau.html`](casey-margenau.html) | Casey Margenau Fine Homes & Estates: homepage |
+| [`mason-dixon.html`](mason-dixon.html) | Mason Dixon Animal Emergency Hospital: homepage |
+| [`highbrow-magazine.html`](highbrow-magazine.html) | Highbrow Magazine: homepage |
+| [`barr-group.html`](barr-group.html) | Barr Group: homepage |
+| [`wssa.html`](wssa.html) | Wine & Spirits Shippers Association: homepage |
+| [`st-michaels.html`](st-michaels.html) | St. Michael's: homepage |
 | [`crown-point-logo.html`](crown-point-logo.html) | Crown Point Construction: logo redesign |
 | [`silk-vision-logo.html`](silk-vision-logo.html) | Silk Vision: logo and palette |
 | [`wssa-logo.html`](wssa-logo.html) | WSSA: logo and palette |
@@ -36,105 +37,152 @@ and its root address sends a visitor on to the portfolio. A page lives at
 | [`govdatahosting-business-cards.html`](govdatahosting-business-cards.html) | GovDataHosting: business cards and icons |
 | [`silk-vision-brochure.html`](silk-vision-brochure.html) | Silk Vision: LASIK brochure |
 
-Every page opens with the portfolio's page wash, ends on its closing band,
-links back to the grid, and leads on to the next project, in the order above.
+"Next project" walks the pages in the order above, and the last leads back to
+the first. `option-9.html`, Crown Point's old address, redirects to
+`crown-point.html`.
 
 ## Files
 
 ```
+*.html                one page per project (above) — written by tools/pages.py
 index.html            sends the root address on to the main portfolio
-*.html                one page per project (the table above)
-css/styles.css        shared: tokens, base, button, wash, chips, card, frames,
-                      live frames, carousel, CTA, motion, responsive
-css/option-9.css      the web pages' layout: the stage
-css/brand.css         the branding pages: the mark on white and dark, its
-                      versions, boards, ads, palette and type
-js/app.js             reveal on scroll, the live frames, the carousel
-assets/<project>/site/  the images, fonts and video each embedded build uses
-assets/silkvision/    the same, for Silk Vision's two subpages
-assets/brand/<project>/  the logos, boards and ads the branding pages show
-tools/embed_build.py  bundles a project's build and embeds it in a page (below)
-DESIGN.md             the design contract — every token, primitive and motion value
+css/styles.css        shared: Drupal, tokens, base, icons, wash, top row, hero,
+                      chips, section, stage, CTA, motion, large screens
+css/web.css           the website pages: desktop/mobile view, browser frame, live frame
+css/brand.css         the branding pages: board, logos, pieces, print, palette,
+                      type, lightbox, and each client's colours
+js/app.js             title fit, reveal, lightbox, live frames, desktop/mobile view
+tools/pages.py        writes every page from one shell
+tools/embed_build.py  bundles a project's build and embeds it in its page
+assets/<project>/site/   the images, fonts and video each embedded build uses
+assets/brand/<project>/  the logos, pieces and photographs the branding pages show
+DESIGN.md             the design contract: tokens, type, primitives, motion
 ```
 
-No build step. Open any HTML file directly, or serve the folder.
+No build step for viewing: open any page directly, or serve the folder
+(`python3 -m http.server`).
 
 ## How the code is organised
 
-- **HTML** carries structure only: no `style=` attributes, no inline
-  scripts. Every icon is a `<symbol>` in a small sprite at the top of the body
-  and is placed with `<svg class="ic"><use href="#i-…">`; its size and stroke
-  come from `.ic` in the stylesheet. Each block opens with a `<!-- ===== -->`
-  comment naming it.
-- **CSS** is one shared sheet plus one small sheet per page. Each file opens
-  with a table of contents and is divided into `/* ===== SECTION ===== */`
-  blocks in page order. Colours that belong to a client project (the swatch
-  strips) live in that option's sheet, not in the shared tokens.
-- **JavaScript** is one file in modern syntax — `const`/`let`, arrow
-  functions, template literals, optional chaining — an IIFE with six parts (title, reveal,
-  lightbox, scrollspy, live frames, carousel). It marks state with classes and attributes and lets
-  the stylesheet decide what they mean; the one value it writes directly is a
-  measurement, the headline size when two lines will not fit.
+- **One shell for every page.** `tools/pages.py` holds it — the stand-in Drupal
+  field, `<main id="ip-main">`, the icon sprite, the wash, the top row, the hero
+  and the closing band — and each page's own data and blocks. Change a page
+  there and run `python3 tools/pages.py`; don't edit the HTML by hand. It reads
+  each website page's embedded build back before rewriting the page, so it
+  never loses one.
+- **HTML** carries structure only: no `style=` attributes and no inline
+  scripts besides the embedded builds. Every icon is a `<symbol>` in the
+  sprite, placed with `<svg class="ip-ic"><use href="#ip-i-…">`.
+- **CSS** is a shared sheet plus one for each kind of page. Each opens with a
+  table of contents and is divided into `/* ===== SECTION ===== */` blocks.
+  A client's colours (swatches, the stripe under the stage) live in
+  `brand.css`, not in the shared tokens.
+- **JavaScript** is one file of modern syntax in an IIFE, in five parts. It
+  marks state with `is-` classes and lets the stylesheets decide what they
+  mean; the values it writes are measurements (the headline size when two
+  lines will not fit, a live frame's width, height and scale).
 
-## Design
+## Running inside Drupal
 
-`DESIGN.md` is the contract. Tokens, type scale, primitives, motion and
-breakpoints were taken from the live portfolio (`portfolio-iwc/css/styles.css`)
-and confirmed in a browser; nothing in the pages uses a value that is not on
-that sheet. The project-specific type specimens (Inter for Casey Margenau, Jost
-for Atlantic Sun Control) were loaded only for the "palette & type" block.
+A page is pasted into the `field--name-field-html-code` field of the
+imageworkscreative.com theme (Bootstrap 3 plus the theme's own CSS). These
+rules keep it rendering the same there as on staging, as on the site's other
+landing pages:
+
+- **Paste only `<main id="ip-main">`** (it includes the icon sprite and, on a
+  website page, the embedded build), with the fonts from the page's `<head>`
+  and the stylesheets and script from staging, absolute, with the current
+  `?v=` values from the page:
+
+  ```html
+  <link rel="stylesheet" href="https://imageworksc.github.io/individual-portfolio/css/styles.css?v=…">
+  <link rel="stylesheet" href="https://imageworksc.github.io/individual-portfolio/css/web.css?v=…">   <!-- or brand.css -->
+  <main id="ip-main" class="ip-scope html-wrapper">…</main>
+  <script src="https://imageworksc.github.io/individual-portfolio/js/app.js?v=…"></script>
+  ```
+
+- **Paths:** everything inside `<main>` that points at a file of this site is
+  absolute, so it loads from staging wherever the page is shown. An embedded
+  build is handed to its frame as `srcdoc`, which resolves paths against the
+  page holding it; `app.js` gives it a `<base>` at the address it was itself
+  loaded from, so the build's images load from staging too.
+- **Everything of ours is prefixed `ip-`**: classes, ids, custom properties
+  and keyframes. The theme styles `.btn`, `.lead`, `.wrap` and Bootstrap's
+  `.hidden`, and defines `--navy`, `--green` and `--blue` on the field itself,
+  so unprefixed names would be overridden. The tokens sit on `.ip-scope`.
+- **Element rules are scoped with `:where(.ip-scope)`**. They reset the
+  theme's `h1`–`h3`, `p`, list, figure and link rules inside the page only and
+  never reach the site's header and footer. `:where()` adds no specificity, so
+  component classes still win without `!important`.
+- **Sizes are in px.** The theme sets `html { font-size: 10px }`, so any `rem`
+  would shrink. Media queries are in px too.
+- **`#ip-main` clears floats** and carries `html-wrapper`, the theme's opt-out
+  for its link and list rules. Never use `id="main"` or the class `section`:
+  the theme caps them at 975–1000px.
+- **Link colours are restated on hover and focus** (top row, chips, button), so
+  Bootstrap's `a:hover` can't recolour them; its focus ring shows for the
+  keyboard only.
+- **Overflow:** the theme hides the field's horizontal overflow; `styles.css`
+  switches it to `overflow-x: clip` only when the field holds `#ip-main`.
+- **The lightbox** is built inside `#ip-main`, so the page's tokens reach it.
+- **`body { margin: 0 }`** is staging only, scoped to `body:has(#ip-main)`.
+- No inline width patches in the field. If one seems needed, the fix belongs
+  in these files.
+
+## Testing
+
+Before handing off, test inside a copy of the live page with the theme CSS
+loaded, at 390, 768, 1440, 1920 and 2560 wide, plus 3840 and 5120. Staging
+alone won't show theme conflicts. Above 2200px the page scales up with `zoom`
+(1.25, 1.5, 1.85, 2.4 — the same steps as the site's other landing pages) so
+it keeps its proportions on QHD, 4K and 5K displays; nothing full-screen is
+sized in viewport units, which `zoom` multiplies.
+
+Bump the versions in `tools/pages.py` (`VERSION`) whenever a stylesheet or
+`app.js` changes, and rewrite the pages: Pages serves everything with
+`max-age=600`, and a browser holding one file while it refetches another would
+render a page unstyled.
 
 ## Publishing
 
-GitHub Pages deploys from `main` through `.github/workflows/pages.yml`
-(the same workflow the `asc-sun-control` repo uses). Push to `main` and the site
-rebuilds.
+GitHub Pages deploys from `main` through `.github/workflows/pages.yml`. Push
+to `main` and the site rebuilds.
 
 ## Making a page for another project
 
-Copy one of the project pages, then replace `<title>`, `<meta
-name="description">`, the `<h1>`, the project label, the browser-bar
-addresses and the next-project link, and embed the new build (below). Then
-add the project to `projects` in the main portfolio's `js/app.js`, with a
-4:3 screenshot of its homepage in `assets/works/`, so it shows on the grid.
+1. Add the page to `WEB` or `BRAND` in `tools/pages.py`, in the place it should
+   take in the "Next project" order.
+2. For a website, embed its build (below), then run `python3 tools/pages.py`.
+3. Add the project to the main portfolio: a folder under `portfolio-iwc/works/`
+   with its `project.json` and its `thumbnail/` (see that repo's README).
 
 ## Embedding a project's build
 
-The interactive frames run the project's real homepage, so its hovers and
-scroll animations can be seen and tried. The build is not loaded from the
-client's domain — a portfolio page usually may not read, or even frame, a
-page on another domain — but carried inside the portfolio page itself,
-minified, and handed to each frame as `srcdoc`. That makes the frames part
-of the page's own origin wherever it is served, and it never touches the
-client's site or its analytics.
+The frame runs the project's real homepage, so its hovers and scroll
+animations can be seen and tried. The build is not loaded from the client's
+domain — a portfolio page usually may not read, or even frame, a page on
+another domain — but carried inside the page itself, minified, and handed to
+the frame as `srcdoc`. That makes the frame part of the page's own origin
+wherever it is served, and it never touches the client's site or its
+analytics.
 
-To do it for another project:
-
-1. Copy the build's images into `assets/<project>/site/`, keeping the
-   folders they had under the build's own `assets/`.
-2. Put the markers `<!-- BUILD:<name> -->` and `<!-- /BUILD:<name> -->`
-   before the `app.js` script in the page.
+1. Copy the build's images into `assets/<project>/site/`, keeping the folders
+   they had under the build's own `assets/`.
+2. Put the markers `<!-- BUILD:<name> -->` and `<!-- /BUILD:<name> -->` in the
+   page (`tools/pages.py` writes them for every frame it lists).
 3. Run
    `python3 tools/embed_build.py <URL or path/to/index.html> <page>.html <name> assets/<project>/site/`
-   — it minifies the build, points its images at the new folder and writes
-   it between the markers. Run it again whenever the build changes.
-4. Give each frame's `<iframe>` `data-build="<name>"`; a section frame also
-   takes `data-anchor` (an id inside the section to show, or a CSS selector
-   for it) and `data-hide`
-   (a selector for anything to switch off, such as a sticky header). For a
-   build not cut into `<section>`s, `data-section` names what to frame
-   instead (e.g. `.paragraph` for a Drupal paragraph).
+   — it minifies the build, points its images at the new folder and writes it
+   between the markers. Run it again whenever the build changes.
 
 Given the build's published URL instead of a file, the script bundles it
 first: the site's own stylesheets and scripts are written inline, and every
-image, font and video it uses is downloaded into `assets/<project>/site/`
-and the references pointed there (Font Awesome, too big to carry, is
-pointed at the same version on cdnjs). `--hide "<selectors>"` hides parts
-of the live site in every frame of the build, such as a cookie banner.
-Analytics and tracking scripts are left out, so portfolio visits never
-count in the client's reports.
-A page given a local file has to be one
-page with its CSS and JS inline and its images under a relative `assets/`
-path. Inside the
-frame its `#` links scroll the frame, links to other sites open in a new
-tab, and its other links and its form do nothing.
+image, font and video it uses is downloaded into `assets/<project>/site/` and
+the references pointed there (Font Awesome, too big to carry, is pointed at the
+same version on cdnjs). `--hide "<selectors>"` hides parts of the live site in
+the frame, such as a cookie banner. Analytics and tracking scripts are left
+out, so portfolio visits never count in the client's reports. A page given a
+local file has to be one page with its CSS and JS inline and its images under
+a relative `assets/` path. Inside the frame its `#` links scroll the frame,
+links to other sites open in a new tab, and its other links and its form do
+nothing.

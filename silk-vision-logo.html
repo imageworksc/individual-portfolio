@@ -8,98 +8,106 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=14">
-  <link rel="stylesheet" href="css/brand.css?v=7">
+  <link rel="stylesheet" href="css/styles.css?v=20">
+  <link rel="stylesheet" href="css/brand.css?v=8">
 </head>
-<body class="br--silk">
+<body>
+
+<!-- Staging stand-in for the Drupal field the page is pasted into. In Drupal,
+     paste only the main element (#ip-main) and the stylesheet and script
+     links: see README, Running inside Drupal. -->
+<div class="field--name-field-html-code">
+<main id="ip-main" class="ip-scope html-wrapper ip-brand--silk">
 
   <!-- ===== ICONS =====
        Every mark on the page, drawn once on a 24px grid. Each use sets its
-       own size and stroke through the .ic class in css/styles.css. -->
+       own size and stroke through .ip-ic in css/styles.css. -->
   <svg class="ip-sprite" aria-hidden="true" focusable="false">
-    <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-    <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
-    <symbol id="i-arrow-cta" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
-    <symbol id="i-pennant" viewBox="0 0 24 24"><path d="M5 21V3M5 4l15 5.5L5 15"/></symbol>
-    <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M15 4.5 7 9.5H4.5A1.5 1.5 0 0 0 3 11v2a1.5 1.5 0 0 0 1.5 1.5H7l8 5z"/><path d="M18.5 9.2a4.2 4.2 0 0 1 0 5.6"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="ip-i-arrow-r" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="ip-i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+    <symbol id="ip-i-arrow-cta" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="ip-i-monitor" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></symbol>
+    <symbol id="ip-i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2"/><path d="M11 18.5h2"/></symbol>
+    <symbol id="ip-i-pennant" viewBox="0 0 24 24"><path d="M5 21V3M5 4l15 5.5L5 15"/></symbol>
+    <symbol id="ip-i-megaphone" viewBox="0 0 24 24"><path d="M15 4.5 7 9.5H4.5A1.5 1.5 0 0 0 3 11v2a1.5 1.5 0 0 0 1.5 1.5H7l8 5z"/><path d="M18.5 9.2a4.2 4.2 0 0 1 0 5.6"/></symbol>
+    <symbol id="ip-i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
   </svg>
 
-  <!-- ===== PAGE WASH ===== -->
-  <div class="page-wash" aria-hidden="true">
-    <span class="page-wash__g"></span>
-    <span class="page-wash__b"></span>
-    <span class="page-wash__s"></span>
+  <!-- ===== WASH ===== -->
+  <div class="ip-wash" aria-hidden="true">
+    <span class="ip-wash__g"></span>
+    <span class="ip-wash__b"></span>
+    <span class="ip-wash__s"></span>
   </div>
 
   <!-- ===== TOP ROW ===== -->
   <nav class="ip-top" aria-label="Portfolio navigation">
-    <div class="iw-wrap">
-      <a class="ip-back" href="https://imageworksc.github.io/portfolio-iwc/"><svg class="ic" aria-hidden="true"><use href="#i-arrow-l"/></svg>Back to portfolio</a>
-      <a class="ip-fwd" href="wssa-logo.html">Next project<svg class="ic" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <div class="ip-wrap">
+      <a class="ip-back" href="https://imageworksc.github.io/portfolio-iwc/"><svg class="ip-ic" aria-hidden="true"><use href="#ip-i-arrow-l"/></svg>Back to portfolio</a>
+      <a class="ip-fwd" href="https://imageworksc.github.io/individual-portfolio/wssa-logo.html">Next project<svg class="ip-ic" aria-hidden="true"><use href="#ip-i-arrow-r"/></svg></a>
     </div>
   </nav>
 
-  <!-- ===== HERO: the lane, the name and the label ===== -->
-  <section class="iw-hero">
-    <div class="inner iwh-in">
+  <!-- ===== HERO: the lane, the name and the project ===== -->
+  <header class="ip-hero">
+    <div class="ip-hero__in">
       <div class="ip-chips">
-        <a class="ip-chip ip-chip--on" href="https://imageworksc.github.io/portfolio-iwc/"><svg class="ic ic--sm" aria-hidden="true"><use href="#i-pennant"/></svg>Branding</a>
+        <a class="ip-chip ip-chip--on" href="https://imageworksc.github.io/portfolio-iwc/"><svg class="ip-ic ip-ic--sm" aria-hidden="true"><use href="#ip-i-pennant"/></svg>Branding</a>
         <span class="ip-chip">Logo</span>
         <span class="ip-chip">Brand palette</span>
       </div>
       <h1 class="ip-title" data-lines="2">Silk Vision</h1>
-      <p><strong>Project:</strong> Logo and brand palette.</p>
+      <p class="ip-hero__lead"><strong>Project:</strong> Logo and brand palette.</p>
     </div>
-  </section>
+  </header>
 
   <!-- ===== STAGE: the mark, on white and on the brand's dark ===== -->
-  <div class="br-stage">
-    <div class="iw-wrap">
-      <div class="br-hero">
-        <div class="br-hero__panel br-hero__panel--light">
-          <img src="assets/brand/silkvision/logo.png" width="2001" height="494" alt="The Silk Vision & Surgical Center logo in its blue and grey, on white.">
+  <div class="ip-stage">
+    <div class="ip-wrap">
+      <div class="ip-board">
+        <div class="ip-board__panel ip-board__panel--light">
+          <img src="https://imageworksc.github.io/individual-portfolio/assets/brand/silkvision/logo.png" width="2001" height="494" alt="The Silk Vision & Surgical Center logo in its blue and grey, on white.">
         </div>
-        <div class="br-hero__panel br-hero__panel--dark">
-          <img src="assets/brand/silkvision/logo.png" width="2001" height="494" class="br-white" alt="The same logo in white, on navy.">
+        <div class="ip-board__panel ip-board__panel--dark">
+          <img src="https://imageworksc.github.io/individual-portfolio/assets/brand/silkvision/logo.png" width="2001" height="494" class="ip-white" alt="The same logo in white, on navy.">
         </div>
-        <span class="br-hero__stripe" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="ip-board__stripe" aria-hidden="true"><i></i><i></i><i></i></span>
       </div>
     </div>
   </div>
 
   <!-- ===== LOGO ===== -->
   <section class="ip-section">
-    <div class="iw-wrap">
-      <h2 class="br-label rv"><span class="ip-eyebrow">Logo</span></h2>
-      <div class="br-logos">
-        <figure class="rv"><div class="br-logo br-logo--white"><img src="assets/brand/silkvision/logo.png" alt="Full-colour logo on white." loading="lazy"></div><figcaption>Full colour</figcaption></figure>
-        <figure class="rv rv-d1"><div class="br-logo br-logo--mist"><img src="assets/brand/silkvision/logo.png" alt="Full-colour logo on a pale grey ground." loading="lazy"></div><figcaption>On a tint</figcaption></figure>
-        <figure class="rv rv-d2"><div class="br-logo br-logo--c1"><img src="assets/brand/silkvision/logo.png" class="br-white" alt="All-white logo on the brand blue." loading="lazy"></div><figcaption>White, on blue</figcaption></figure>
-        <figure class="rv rv-d3"><div class="br-logo br-logo--c3"><img src="assets/brand/silkvision/logo.png" class="br-white" alt="All-white logo on plum." loading="lazy"></div><figcaption>White, on plum</figcaption></figure>
+    <div class="ip-wrap">
+      <h2 class="ip-label ip-rv"><span class="ip-eyebrow">Logo</span></h2>
+      <div class="ip-logos">
+        <figure class="ip-rv"><div class="ip-logo ip-logo--white"><img src="https://imageworksc.github.io/individual-portfolio/assets/brand/silkvision/logo.png" alt="Full-colour logo on white." loading="lazy"></div><figcaption>Full colour</figcaption></figure>
+        <figure class="ip-rv ip-rv-d1"><div class="ip-logo ip-logo--mist"><img src="https://imageworksc.github.io/individual-portfolio/assets/brand/silkvision/logo.png" alt="Full-colour logo on a pale grey ground." loading="lazy"></div><figcaption>On a tint</figcaption></figure>
+        <figure class="ip-rv ip-rv-d2"><div class="ip-logo ip-logo--c1"><img src="https://imageworksc.github.io/individual-portfolio/assets/brand/silkvision/logo.png" class="ip-white" alt="All-white logo on the brand blue." loading="lazy"></div><figcaption>White, on blue</figcaption></figure>
+        <figure class="ip-rv ip-rv-d3"><div class="ip-logo ip-logo--c3"><img src="https://imageworksc.github.io/individual-portfolio/assets/brand/silkvision/logo.png" class="ip-white" alt="All-white logo on plum." loading="lazy"></div><figcaption>White, on plum</figcaption></figure>
       </div>
     </div>
   </section>
 
   <!-- ===== PALETTE & TYPE ===== -->
   <section class="ip-section">
-    <div class="iw-wrap">
-      <h2 class="br-label rv"><span class="ip-eyebrow">Palette &amp; type</span></h2>
-      <div class="ip-brand br-brand">
-        <div class="ip-swatches br-swatches rv">
-          <div class="ip-swatch"><i class="br-sw-silk-blue"></i><b>Brand Blue</b><span>#005894</span></div>
-          <div class="ip-swatch"><i class="br-sw-silk-navy"></i><b>Deep Navy</b><span>#013559</span></div>
-          <div class="ip-swatch"><i class="br-sw-silk-plum"></i><b>Plum</b><span>#800080</span></div>
-          <div class="ip-swatch"><i class="br-sw-silk-grey"></i><b>Silver</b><span>#8B9DA1</span></div>
+    <div class="ip-wrap">
+      <h2 class="ip-label ip-rv"><span class="ip-eyebrow">Palette &amp; type</span></h2>
+      <div class="ip-palette">
+        <div class="ip-swatches ip-rv">
+          <div class="ip-swatch"><i class="ip-sw-silk-blue"></i><b>Brand Blue</b><span>#005894</span></div>
+          <div class="ip-swatch"><i class="ip-sw-silk-navy"></i><b>Deep Navy</b><span>#013559</span></div>
+          <div class="ip-swatch"><i class="ip-sw-silk-plum"></i><b>Plum</b><span>#800080</span></div>
+          <div class="ip-swatch"><i class="ip-sw-silk-grey"></i><b>Silver</b><span>#8B9DA1</span></div>
         </div>
-        <div class="ip-type ip-type--poppins br-type rv rv-d1">
-          <div class="ip-type__aa fw-600" aria-hidden="true">Aa</div>
+        <div class="ip-type ip-type--poppins ip-rv ip-rv-d1">
+          <div class="ip-type__aa ip-fw-600" aria-hidden="true">Aa</div>
           <div class="ip-type__name">Poppins</div>
           <div class="ip-type__meta">Titles and buttons, with Inter for text</div>
           <div class="ip-type__weights">
-            <span class="fw-600">SemiBold</span>
-            <span class="fw-500">Medium</span>
-            <span class="fw-400">Regular</span>
+            <span class="ip-fw-600">SemiBold</span>
+            <span class="ip-fw-500">Medium</span>
+            <span class="ip-fw-400">Regular</span>
           </div>
         </div>
       </div>
@@ -107,14 +115,17 @@
   </section>
 
   <!-- ===== CTA ===== -->
-  <section class="iw-cta" id="contact">
-    <div class="inner">
-      <h2>Have a project in mind?</h2>
-      <p>Whether you need a brand or a website that moves, our senior team handles it start to finish — all under one roof.</p>
-      <a href="https://imageworksc.github.io/portfolio-iwc/#contact" class="iw-btn iw-btn--primary cta-btn">Get started today<svg class="ic" aria-hidden="true"><use href="#i-arrow-cta"/></svg></a>
+  <section class="ip-cta" aria-labelledby="ip-cta-title">
+    <div class="ip-cta__in">
+      <h2 class="ip-cta__title" id="ip-cta-title">Have a project in mind?</h2>
+      <p class="ip-cta__lead">Whether you need a brand or a website that moves, our senior team handles it start to finish — all under one roof.</p>
+      <a class="ip-cta__btn" href="https://www.imageworkscreative.com/start-a-project">Get started today<svg class="ip-ic" aria-hidden="true"><use href="#ip-i-arrow-cta"/></svg></a>
     </div>
   </section>
 
-  <script src="js/app.js?v=21"></script>
+</main>
+</div>
+
+<script src="js/app.js?v=22"></script>
 </body>
 </html>

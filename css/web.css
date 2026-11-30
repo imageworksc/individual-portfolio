@@ -1,0 +1,65 @@
+/* Web — the website project pages
+   The project's own build running in a browser frame, under the hero, so its
+   hovers and scroll animations can be seen rather than described.
+
+     VIEW     desktop or mobile: two chips over the stage
+     BROWSER  the frame: a chrome bar with the address
+     LIVE     the build in the frame, and the chip that wakes it */
+
+/* ===== VIEW =====
+   Mobile holds the stage to a phone's width; app.js (VIEW) then lays each
+   build out at a phone's width and reloads it there. */
+.ip-view { display: flex; justify-content: center; gap: 6px; margin-bottom: 18px; }
+.ip-stage.is-mobile .ip-live { max-width: 420px; margin-inline: auto; }
+/* a project with more than one page shows each in its own frame */
+.ip-stage .ip-live + .ip-live { margin-top: clamp(32px, 4vw, 48px); }
+
+/* ===== BROWSER ===== */
+.ip-browser {
+  position: relative; overflow: hidden;
+  border: 1px solid rgba(20,60,102,.16); border-radius: var(--ip-r-card);
+  background: var(--ip-card-bg);
+  box-shadow: 0 12px 32px rgba(9,40,80,.08);
+}
+.ip-browser__bar {
+  display: flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px;
+  background: var(--ip-white); border-bottom: 1px solid var(--ip-line);
+}
+.ip-browser__bar i { width: 10px; height: 10px; border-radius: 50%; background: #dce3ec; }
+.ip-browser__url {
+  display: flex; align-items: center; flex: 1; max-width: 360px; height: 20px;
+  margin-left: 10px; padding: 0 10px; border-radius: 4px;
+  background: var(--ip-card-bg);
+  font-size: 11.5px; font-weight: 600; color: var(--ip-muted-2); white-space: nowrap; overflow: hidden;
+}
+
+/* ===== LIVE =====
+   app.js (LIVE) lays the build out at a desktop's, a tablet's or a phone's
+   width, scales it to the frame and sets the frame's height. The frame takes
+   no pointer until it is clicked — the page around it scrolls as normal —
+   and the chip says how to wake it; once it has the pointer the chip goes. */
+.ip-live__view { position: relative; overflow: hidden; height: 560px; background: var(--ip-white); }
+.ip-live__view iframe {
+  position: absolute; top: 0; left: 0; width: 1440px; height: 900px;
+  border: 0; transform-origin: 0 0; pointer-events: none;
+}
+.ip-live.is-live .ip-live__view iframe { pointer-events: auto; }
+.ip-live__on {
+  position: absolute; inset: 0; z-index: 2; width: 100%;
+  padding: 0; border: 0; background: transparent; cursor: pointer;
+}
+.ip-live.is-live .ip-live__on { display: none; }
+.ip-live__chip {
+  position: absolute; right: 14px; bottom: 14px;
+  display: inline-flex; align-items: center; height: 30px; padding: 0 12px;
+  border-radius: var(--ip-r); background: rgba(20,60,102,.82); color: var(--ip-white);
+  -webkit-backdrop-filter: blur(7px); backdrop-filter: blur(7px);
+  font-size: 12.5px; font-weight: 700; letter-spacing: .2px;
+  transition: transform .25s var(--ip-ease), background-color .25s ease;
+}
+.ip-live__on:hover .ip-live__chip { transform: translateY(-3px); background: var(--ip-navy); }
+.ip-live figcaption { padding-top: 14px; text-align: center; font-size: var(--ip-step-sm); font-weight: 600; color: var(--ip-muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .ip-live__on:hover .ip-live__chip { transform: none; }
+}

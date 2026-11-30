@@ -8,81 +8,87 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=14">
-  <link rel="stylesheet" href="css/option-9.css?v=6">
+  <link rel="stylesheet" href="css/styles.css?v=20">
+  <link rel="stylesheet" href="css/web.css?v=1">
 </head>
 <body>
 
+<!-- Staging stand-in for the Drupal field the page is pasted into. In Drupal,
+     paste only the main element (#ip-main) and the stylesheet and script
+     links: see README, Running inside Drupal. -->
+<div class="field--name-field-html-code">
+<main id="ip-main" class="ip-scope html-wrapper">
+
   <!-- ===== ICONS =====
        Every mark on the page, drawn once on a 24px grid. Each use sets its
-       own size and stroke through the .ic class in css/styles.css. -->
+       own size and stroke through .ip-ic in css/styles.css. -->
   <svg class="ip-sprite" aria-hidden="true" focusable="false">
-    <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-    <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
-    <symbol id="i-arrow-d" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
-    <symbol id="i-arrow-cta" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
-    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2"/><path d="M11 18.5h2"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="ip-i-arrow-r" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="ip-i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+    <symbol id="ip-i-arrow-cta" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="ip-i-monitor" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></symbol>
+    <symbol id="ip-i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2"/><path d="M11 18.5h2"/></symbol>
+    <symbol id="ip-i-pennant" viewBox="0 0 24 24"><path d="M5 21V3M5 4l15 5.5L5 15"/></symbol>
+    <symbol id="ip-i-megaphone" viewBox="0 0 24 24"><path d="M15 4.5 7 9.5H4.5A1.5 1.5 0 0 0 3 11v2a1.5 1.5 0 0 0 1.5 1.5H7l8 5z"/><path d="M18.5 9.2a4.2 4.2 0 0 1 0 5.6"/></symbol>
+    <symbol id="ip-i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
   </svg>
 
-  <!-- ===== PAGE WASH ===== -->
-  <div class="page-wash" aria-hidden="true">
-    <span class="page-wash__g"></span>
-    <span class="page-wash__b"></span>
-    <span class="page-wash__s"></span>
+  <!-- ===== WASH ===== -->
+  <div class="ip-wash" aria-hidden="true">
+    <span class="ip-wash__g"></span>
+    <span class="ip-wash__b"></span>
+    <span class="ip-wash__s"></span>
   </div>
 
   <!-- ===== TOP ROW ===== -->
   <nav class="ip-top" aria-label="Portfolio navigation">
-    <div class="iw-wrap">
-      <a class="ip-back" href="https://imageworksc.github.io/portfolio-iwc/"><svg class="ic" aria-hidden="true"><use href="#i-arrow-l"/></svg>Back to portfolio</a>
-      <a class="ip-fwd" href="st-michaels.html">Next project<svg class="ic" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <div class="ip-wrap">
+      <a class="ip-back" href="https://imageworksc.github.io/portfolio-iwc/"><svg class="ip-ic" aria-hidden="true"><use href="#ip-i-arrow-l"/></svg>Back to portfolio</a>
+      <a class="ip-fwd" href="https://imageworksc.github.io/individual-portfolio/st-michaels.html">Next project<svg class="ip-ic" aria-hidden="true"><use href="#ip-i-arrow-r"/></svg></a>
     </div>
   </nav>
 
-  <!-- ===== HERO: the lane and the name ===== -->
-  <section class="iw-hero">
-    <div class="inner iwh-in">
+  <!-- ===== HERO: the lane, the name and the project ===== -->
+  <header class="ip-hero">
+    <div class="ip-hero__in">
       <div class="ip-chips">
-        <a class="ip-chip ip-chip--on" href="https://imageworksc.github.io/portfolio-iwc/"><svg class="ic ic--sm" aria-hidden="true"><use href="#i-monitor"/></svg>Web</a>
+        <a class="ip-chip ip-chip--on" href="https://imageworksc.github.io/portfolio-iwc/"><svg class="ip-ic ip-ic--sm" aria-hidden="true"><use href="#ip-i-monitor"/></svg>Web</a>
         <span class="ip-chip">Website design</span>
         <span class="ip-chip">Interactions</span>
       </div>
       <h1 class="ip-title" data-lines="2">Wine &amp; Spirits Shippers Association</h1>
-      <p><strong>Project:</strong> Custom website design.</p>
+      <p class="ip-hero__lead"><strong>Project:</strong> Custom website design.</p>
     </div>
-  </section>
+  </header>
 
-  <!-- ===== LIVE: the site itself, moving =====
-       The build runs inside the frame. Until it is clicked it drifts down
-       the page by itself (app.js, LIVE), so its scroll animations play;
-       a click hands it the pointer — hover, scroll, open — and leaving the
-       frame hands it back. -->
-  <div class="o9-stage">
-    <div class="iw-wrap">
+  <!-- ===== STAGE: the site itself, live =====
+       The build runs inside the frame. Until it is clicked it drifts down the
+       page by itself (app.js, LIVE), so its scroll animations play; a click
+       hands it the pointer, and leaving the frame hands it back. -->
+  <div class="ip-stage">
+    <div class="ip-wrap">
       <div class="ip-view" role="group" aria-label="View the site on">
-        <button type="button" class="ip-chip ip-chip--on" data-view="desktop" aria-pressed="true"><svg class="ic ic--sm" aria-hidden="true"><use href="#i-monitor"/></svg>Desktop</button>
-        <button type="button" class="ip-chip" data-view="mobile" aria-pressed="false"><svg class="ic ic--sm" aria-hidden="true"><use href="#i-phone"/></svg>Mobile</button>
+        <button type="button" class="ip-chip ip-chip--on" data-view="desktop" aria-pressed="true"><svg class="ip-ic ip-ic--sm" aria-hidden="true"><use href="#ip-i-monitor"/></svg>Desktop</button>
+        <button type="button" class="ip-chip" data-view="mobile" aria-pressed="false"><svg class="ip-ic ip-ic--sm" aria-hidden="true"><use href="#ip-i-phone"/></svg>Mobile</button>
       </div>
-        <figure class="ip-live ip-live--stage rv" data-autoscroll>
-          <div class="ip-browser">
-            <div class="ip-browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="ip-browser__url">wssa.com</span></div>
-            <div class="ip-live__view">
-              <iframe data-build="wssa" title="WSSA homepage, live" tabindex="-1"></iframe>
-              <button type="button" class="ip-live__on"><span class="ip-live__chip">Click to try it</span></button>
-            </div>
+      <figure class="ip-live ip-rv">
+        <div class="ip-browser">
+          <div class="ip-browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="ip-browser__url">wssa.com</span></div>
+          <div class="ip-live__view">
+            <iframe data-build="wssa" title="WSSA homepage, live" tabindex="-1"></iframe>
+            <button type="button" class="ip-live__on"><span class="ip-live__chip">Click to try it</span></button>
           </div>
-        </figure>
+        </div>
+      </figure>
     </div>
   </div>
 
   <!-- ===== CTA ===== -->
-  <section class="iw-cta" id="contact">
-    <div class="inner">
-      <h2>Have a project in mind?</h2>
-      <p>Whether you need a brand or a website that moves, our senior team handles it start to finish — all under one roof.</p>
-      <a href="https://imageworksc.github.io/portfolio-iwc/#contact" class="iw-btn iw-btn--primary cta-btn">Get started today<svg class="ic" aria-hidden="true"><use href="#i-arrow-cta"/></svg></a>
+  <section class="ip-cta" aria-labelledby="ip-cta-title">
+    <div class="ip-cta__in">
+      <h2 class="ip-cta__title" id="ip-cta-title">Have a project in mind?</h2>
+      <p class="ip-cta__lead">Whether you need a brand or a website that moves, our senior team handles it start to finish — all under one roof.</p>
+      <a class="ip-cta__btn" href="https://www.imageworkscreative.com/start-a-project">Get started today<svg class="ip-ic" aria-hidden="true"><use href="#ip-i-arrow-cta"/></svg></a>
     </div>
   </section>
 
@@ -112,7 +118,9 @@ Drupal.debounce=function(func,wait,immediate){let timeout;let result;return func
 (function($,Drupal){"use strict";$(document).ready(function(){var winwidth=$(window).width();$("#block-works-main-menu-menu .dropdown-toggle").hover(function(){if(winwidth>1023)$(this).addClass("show");},function(){if(winwidth>1023)$(this).removeClass("show");});});Drupal.behaviors.youtubeSlideshow={attach:function(context,settings){$(once('youtube-thumbnails','.view-youtube-slideshow .splide',context)).each(function(){var mainSplide=this;var checkMount=setInterval(function(){if(mainSplide.classList.contains('is-mounted')&&mainSplide.splide){clearInterval(checkMount);setTimeout(function(){buildThumbnails(mainSplide);},500);}},200);setTimeout(function(){clearInterval(checkMount);},10000);});function buildThumbnails(mainEl){var splide=mainEl.splide;var slides=mainEl.querySelectorAll('.splide__slide');if(mainEl.parentNode.querySelector('.yt-thumbnail-wrapper'))return;var thumbWrapper=document.createElement('div');thumbWrapper.className='yt-thumbnail-wrapper';var prevBtn=document.createElement('button');prevBtn.className='yt-thumb-btn yt-thumb-prev';prevBtn.innerHTML='<img src="assets/wssa/site/themes/works/images/previous.png" alt="Previous">';var nextBtn=document.createElement('button');nextBtn.className='yt-thumb-btn yt-thumb-next';nextBtn.innerHTML='<img src="assets/wssa/site/themes/works/images/next.png" alt="Next">';var thumbNav=document.createElement('div');thumbNav.className='yt-thumbnail-nav';var thumbTrack=document.createElement('div');thumbTrack.className='yt-thumbnail-track';var thumbCount=0;var thumbnails=[];slides.forEach(function(slide,index){var iframe=slide.querySelector('iframe');var videoId='';if(iframe){var src=iframe.src||iframe.dataset.src||'';var match=src.match(/youtube\.com\/embed\/([^?]+)/);if(match)videoId=match[1];}if(!videoId){var videoEl=slide.querySelector('[data-video-id]');if(videoEl)videoId=videoEl.dataset.videoId;}if(!videoId)return;var thumb=document.createElement('div');thumb.className='yt-thumbnail'+(index===0?' is-active':'');thumb.dataset.index=index;var img=document.createElement('img');img.src='https://img.youtube.com/vi/'+videoId+'/mqdefault.jpg';img.alt='Video '+(index+1);thumb.appendChild(img);thumbTrack.appendChild(thumb);thumbnails.push(thumb);thumbCount++;thumb.addEventListener('click',function(){splide.go(index);});});if(thumbCount===0)return;thumbNav.appendChild(thumbTrack);thumbWrapper.appendChild(prevBtn);thumbWrapper.appendChild(thumbNav);thumbWrapper.appendChild(nextBtn);mainEl.parentNode.insertBefore(thumbWrapper,mainEl.nextSibling);var currentOffset=0;var visibleCount=4;var thumbGap=15;var thumbWidth=180;function updateDisplay(){var videoWidth=mainEl.offsetWidth;thumbWrapper.style.width=videoWidth+'px';thumbWrapper.style.margin='10px auto 0';var btnWidth=prevBtn.offsetWidth+nextBtn.offsetWidth+10;var availableWidth=videoWidth-btnWidth;visibleCount=Math.floor((availableWidth+thumbGap)/(thumbWidth+thumbGap));visibleCount=Math.max(1,Math.min(visibleCount,thumbCount));var navWidth=(visibleCount*thumbWidth)+((visibleCount-1)*thumbGap);thumbNav.style.width=navWidth+'px';thumbNav.style.overflow='hidden';var totalTrackWidth=(thumbCount*thumbWidth)+((thumbCount-1)*thumbGap);thumbTrack.style.width=totalTrackWidth+'px';thumbTrack.style.display='flex';thumbTrack.style.gap=thumbGap+'px';thumbnails.forEach(function(thumb){thumb.style.width=thumbWidth+'px';thumb.style.flexShrink='0';});var maxOffset=Math.max(0,thumbCount-visibleCount);currentOffset=Math.min(currentOffset,maxOffset);currentOffset=Math.max(0,currentOffset);var translateX=currentOffset*(thumbWidth+thumbGap);thumbTrack.style.transform='translateX(-'+translateX+'px)';thumbTrack.style.transition='transform 0.3s ease';prevBtn.classList.toggle('is-disabled',currentOffset===0);nextBtn.classList.toggle('is-disabled',currentOffset>=maxOffset);}prevBtn.addEventListener('click',function(){if(currentOffset>0){currentOffset=Math.max(0,currentOffset-visibleCount);updateDisplay();}});nextBtn.addEventListener('click',function(){var maxOffset=Math.max(0,thumbCount-visibleCount);if(currentOffset<maxOffset){currentOffset=Math.min(maxOffset,currentOffset+visibleCount);updateDisplay();}});splide.on('moved',function(newIndex){thumbnails.forEach(function(t,i){t.classList.toggle('is-active',i===newIndex);});if(newIndex<currentOffset){currentOffset=newIndex;updateDisplay();}else{if(newIndex>=currentOffset+visibleCount){currentOffset=newIndex-visibleCount+1;updateDisplay();}}});updateDisplay();window.addEventListener('resize',updateDisplay);}}};})(jQuery,Drupal);;<\/script> </body> </html></script>
   <!-- /BUILD:wssa -->
 
+</main>
+</div>
 
-  <script src="js/app.js?v=21"></script>
+<script src="js/app.js?v=22"></script>
 </body>
 </html>

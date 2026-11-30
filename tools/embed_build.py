@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Embed a project's built homepage inside a portfolio page.
 
-The live frames (css/styles.css LIVE FRAMES, js/app.js LIVE) can show a
+The live frames (css/web.css LIVE, js/app.js LIVE) can show a
 project's own build. In production the build sits on the client's domain,
 which the portfolio page may not read or even frame; so instead the build's
 code is carried inside the portfolio page itself, minified, and app.js hands
