@@ -6,7 +6,10 @@
 Each page is the same shell — the stand-in Drupal field, <main id="ip-main">,
 the icon sprite, the wash, the top row, the hero and the closing band — around
 its own stage and sections. PAGES lists them in the order "Next project" walks
-them, and the last leads back to the first.
+them, and the last leads back to the first: the live websites (WEB), the
+branding pages made by hand (BRAND), then the projects delivered as images
+(GALLERY), which are read from tools/projects.json — one entry per page, with
+its lane, type, client and images under assets/projects/<page>/.
 
 A website page carries its project's build, minified, between
 <!-- BUILD:name --> markers (tools/embed_build.py writes it). The build is read
@@ -19,6 +22,7 @@ The stylesheet and script links in <head> stay relative for staging; the README
 gives the absolute ones to paste. Bump the versions below whenever a
 stylesheet or the script changes.
 """
+import json
 import os
 import re
 import sys
@@ -27,7 +31,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://imageworksc.github.io/individual-portfolio/"
 PORTFOLIO = "https://imageworksc.github.io/portfolio-iwc/"
 START = "https://www.imageworkscreative.com/start-a-project"
-VERSION = {"styles": 20, "web": 1, "brand": 8, "app": 22}
+VERSION = {"styles": 20, "web": 1, "brand": 9, "app": 22}
 JAKARTA = "family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400"
 
 LANES = {
@@ -551,7 +555,44 @@ for _p in BRAND:
     _p.setdefault("lane", "branding")
     _p["kind"] = "brand"
 
-PAGES = WEB + BRAND
+# ---------- gallery pages: a project shown as its images ----------
+# tools/projects.json lists them: the work delivered as images (screenshots,
+# mockups, photographs), one page per client and kind of work. Each image is
+# shown at its own size, one under the other, and opens full size.
+
+def gallery_body(p):
+    n = len(p["images"])
+    figs = []
+    for i, img in enumerate(p["images"]):
+        alt = f"{p['type']} for {p['name']}" + (f", {i + 1} of {n}" if n > 1 else "")
+        reveal = f' class="ip-shot ip-rv"' if i else ' class="ip-shot"'
+        lazy = ' loading="lazy"' if i else ""
+        figs.append(f'      <figure{reveal}>\n'
+                    f'        <button type="button" class="ip-shot__frame" data-zoom="{asset(img["src"])}" aria-label="Open {alt} full size">'
+                    f'<img src="{asset(img["src"])}" width="{img["w"]}" height="{img["h"]}" alt="{alt}"{lazy}></button>\n'
+                    f'      </figure>')
+    return f"""
+  <!-- ===== STAGE: the work, each image opened full size ===== -->
+  <div class="ip-stage">
+    <div class="ip-wrap ip-gallery">
+{chr(10).join(figs)}
+    </div>
+  </div>
+"""
+
+
+GALLERY = []
+for _g in json.load(open(os.path.join(ROOT, "tools", "projects.json"), encoding="utf-8")):
+    _name = _g["name"].replace("&", "&amp;")
+    _type = _g["type"].replace("&", "&amp;")
+    GALLERY.append(dict(
+        file=_g["file"], kind="gallery", lane=_g["lane"], images=_g["images"],
+        title=f"{_name} {_type.lower()}",
+        desc=f"{_type} for {_name} — by ImageWorks Creative.",
+        chips=[_type], name=_name, type=_g["type"], project=_g["project"],
+    ))
+
+PAGES = WEB + BRAND + GALLERY
 
 # Old addresses that must keep working, and the page each now is.
 MOVED = {"option-9.html": "crown-point.html"}
@@ -582,6 +623,8 @@ def main():
         nxt = PAGES[(i + 1) % len(PAGES)]["file"]
         if p["kind"] == "web":
             html = page_html(p, nxt, web_body(p), read_builds(p))
+        elif p["kind"] == "gallery":
+            html = page_html(p, nxt, gallery_body(p))
         else:
             html = page_html(p, nxt, p["body"]())
         pages.append((p["file"], html))

@@ -1,0 +1,3830 @@
+[
+ {
+  "file": "agustawestland-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "AgustaWestland",
+  "images": [
+   {
+    "src": "assets/projects/agustawestland-homepage/agustawestland-homepage.jpg",
+    "w": 700,
+    "h": 455
+   }
+  ]
+ },
+ {
+  "file": "alertra-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Alertra",
+  "images": [
+   {
+    "src": "assets/projects/alertra-homepage/alertra-homepage-1.jpg",
+    "w": 1000,
+    "h": 807
+   },
+   {
+    "src": "assets/projects/alertra-homepage/alertra-homepage-2.jpg",
+    "w": 1000,
+    "h": 1949
+   }
+  ]
+ },
+ {
+  "file": "apogee-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Apogee",
+  "images": [
+   {
+    "src": "assets/projects/apogee-homepage/apogee-homepage-1.jpg",
+    "w": 1000,
+    "h": 1592
+   },
+   {
+    "src": "assets/projects/apogee-homepage/apogee-homepage-2.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ]
+ },
+ {
+  "file": "argias-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Argias",
+  "images": [
+   {
+    "src": "assets/projects/argias-homepage/argias-homepage.jpg",
+    "w": 700,
+    "h": 480
+   }
+  ]
+ },
+ {
+  "file": "bonedge-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "BonEDGE",
+  "images": [
+   {
+    "src": "assets/projects/bonedge-homepage/bonedge-homepage.jpg",
+    "w": 1000,
+    "h": 1979
+   }
+  ]
+ },
+ {
+  "file": "bonaero-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Bonaero",
+  "images": [
+   {
+    "src": "assets/projects/bonaero-homepage/bonaero-homepage.jpg",
+    "w": 700,
+    "h": 422
+   }
+  ]
+ },
+ {
+  "file": "boneal-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Boneal",
+  "images": [
+   {
+    "src": "assets/projects/boneal-homepage/boneal-homepage.jpg",
+    "w": 1000,
+    "h": 2060
+   }
+  ]
+ },
+ {
+  "file": "capitol-shine-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Capitol Shine",
+  "images": [
+   {
+    "src": "assets/projects/capitol-shine-homepage/capitol-shine-homepage.jpg",
+    "w": 1000,
+    "h": 1573
+   }
+  ]
+ },
+ {
+  "file": "cellf-bio-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Cellf Bio",
+  "images": [
+   {
+    "src": "assets/projects/cellf-bio-homepage/cellf-bio-homepage.jpg",
+    "w": 1000,
+    "h": 686
+   }
+  ]
+ },
+ {
+  "file": "commercial-works-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Commercial Works",
+  "images": [
+   {
+    "src": "assets/projects/commercial-works-homepage/commercial-works-homepage.jpg",
+    "w": 700,
+    "h": 525
+   }
+  ]
+ },
+ {
+  "file": "crest-cleaners-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Crest Cleaners",
+  "images": [
+   {
+    "src": "assets/projects/crest-cleaners-homepage/crest-cleaners-homepage-1.jpg",
+    "w": 1000,
+    "h": 726
+   },
+   {
+    "src": "assets/projects/crest-cleaners-homepage/crest-cleaners-homepage-2.jpg",
+    "w": 1000,
+    "h": 2035
+   }
+  ]
+ },
+ {
+  "file": "ct-americas-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "CT Americas",
+  "images": [
+   {
+    "src": "assets/projects/ct-americas-homepage/ct-americas-homepage.jpg",
+    "w": 1000,
+    "h": 2829
+   }
+  ]
+ },
+ {
+  "file": "cygnus-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Cygnus",
+  "images": [
+   {
+    "src": "assets/projects/cygnus-homepage/cygnus-homepage-1.jpg",
+    "w": 1000,
+    "h": 2039
+   },
+   {
+    "src": "assets/projects/cygnus-homepage/cygnus-homepage-2.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "diamond-building-services-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Diamond Building Services",
+  "images": [
+   {
+    "src": "assets/projects/diamond-building-services-homepage/diamond-building-services-homepage-1.jpg",
+    "w": 1000,
+    "h": 1352
+   },
+   {
+    "src": "assets/projects/diamond-building-services-homepage/diamond-building-services-homepage-2.jpg",
+    "w": 1000,
+    "h": 749
+   }
+  ]
+ },
+ {
+  "file": "dodge-chrome-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Dodge Chrome",
+  "images": [
+   {
+    "src": "assets/projects/dodge-chrome-homepage/dodge-chrome-homepage.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "dons-pizza-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Don’s Pizza",
+  "images": [
+   {
+    "src": "assets/projects/dons-pizza-homepage/dons-pizza-homepage.jpg",
+    "w": 1000,
+    "h": 2795
+   }
+  ]
+ },
+ {
+  "file": "drain-defender-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Drain Defender",
+  "images": [
+   {
+    "src": "assets/projects/drain-defender-homepage/drain-defender-homepage.jpg",
+    "w": 1000,
+    "h": 2400
+   }
+  ]
+ },
+ {
+  "file": "evolutionary-tree-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Evolutionary Tree",
+  "images": [
+   {
+    "src": "assets/projects/evolutionary-tree-homepage/evolutionary-tree-homepage.jpg",
+    "w": 1000,
+    "h": 3418
+   }
+  ]
+ },
+ {
+  "file": "fed-financial-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Fed Financial",
+  "images": [
+   {
+    "src": "assets/projects/fed-financial-homepage/fed-financial-homepage.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "focus-architecture-and-design-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Focus Architecture + Design",
+  "images": [
+   {
+    "src": "assets/projects/focus-architecture-and-design-homepage/focus-architecture-and-design-homepage.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "foley-mechanical-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Foley Mechanical",
+  "images": [
+   {
+    "src": "assets/projects/foley-mechanical-homepage/foley-mechanical-homepage.jpg",
+    "w": 1000,
+    "h": 3775
+   }
+  ]
+ },
+ {
+  "file": "fortitude-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Fortitude",
+  "images": [
+   {
+    "src": "assets/projects/fortitude-homepage/fortitude-homepage-1.jpg",
+    "w": 1000,
+    "h": 2955
+   },
+   {
+    "src": "assets/projects/fortitude-homepage/fortitude-homepage-2.jpg",
+    "w": 1000,
+    "h": 652
+   }
+  ]
+ },
+ {
+  "file": "galilee-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Galilee",
+  "images": [
+   {
+    "src": "assets/projects/galilee-homepage/galilee-homepage.jpg",
+    "w": 1000,
+    "h": 893
+   }
+  ]
+ },
+ {
+  "file": "gastroenterology-associates-of-northern-virginia-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Gastroenterology Associates of Northern Virginia",
+  "images": [
+   {
+    "src": "assets/projects/gastroenterology-associates-of-northern-virginia-homepage/gastroenterology-associates-of-northern-virginia-homepage-1.jpg",
+    "w": 797,
+    "h": 583
+   },
+   {
+    "src": "assets/projects/gastroenterology-associates-of-northern-virginia-homepage/gastroenterology-associates-of-northern-virginia-homepage-2.jpg",
+    "w": 1000,
+    "h": 1560
+   }
+  ]
+ },
+ {
+  "file": "govdatahosting-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "GovDataHosting",
+  "images": [
+   {
+    "src": "assets/projects/govdatahosting-homepage/govdatahosting-homepage.jpg",
+    "w": 1000,
+    "h": 3752
+   }
+  ]
+ },
+ {
+  "file": "higher-admission-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Higher Admission",
+  "images": [
+   {
+    "src": "assets/projects/higher-admission-homepage/higher-admission-homepage.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "integrity-m-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Integrity M",
+  "images": [
+   {
+    "src": "assets/projects/integrity-m-homepage/integrity-m-homepage.jpg",
+    "w": 1000,
+    "h": 2977
+   }
+  ]
+ },
+ {
+  "file": "it-cnp-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "IT-CNP",
+  "images": [
+   {
+    "src": "assets/projects/it-cnp-homepage/it-cnp-homepage-1.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "assets/projects/it-cnp-homepage/it-cnp-homepage-2.jpg",
+    "w": 1000,
+    "h": 2790
+   }
+  ]
+ },
+ {
+  "file": "jackwax-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Jackwax",
+  "images": [
+   {
+    "src": "assets/projects/jackwax-homepage/jackwax-homepage.jpg",
+    "w": 1000,
+    "h": 736
+   }
+  ]
+ },
+ {
+  "file": "james-hricko-architect-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "James Hricko Architect",
+  "images": [
+   {
+    "src": "assets/projects/james-hricko-architect-homepage/james-hricko-architect-homepage.jpg",
+    "w": 1000,
+    "h": 815
+   }
+  ]
+ },
+ {
+  "file": "jrc-integrated-systems-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "JRC Integrated Systems",
+  "images": [
+   {
+    "src": "assets/projects/jrc-integrated-systems-homepage/jrc-integrated-systems-homepage.jpg",
+    "w": 1000,
+    "h": 2445
+   }
+  ]
+ },
+ {
+  "file": "knowesis-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Knowesis",
+  "images": [
+   {
+    "src": "assets/projects/knowesis-homepage/knowesis-homepage.jpg",
+    "w": 700,
+    "h": 602
+   }
+  ]
+ },
+ {
+  "file": "launchpaw-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Launchpaw",
+  "images": [
+   {
+    "src": "assets/projects/launchpaw-homepage/launchpaw-homepage.jpg",
+    "w": 1000,
+    "h": 719
+   }
+  ]
+ },
+ {
+  "file": "lowes-island-dentistry-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Lowes Island Dentistry",
+  "images": [
+   {
+    "src": "assets/projects/lowes-island-dentistry-homepage/lowes-island-dentistry-homepage.jpg",
+    "w": 1000,
+    "h": 706
+   }
+  ]
+ },
+ {
+  "file": "matthew-bowe-design-build-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Matthew Bowe Design Build",
+  "images": [
+   {
+    "src": "assets/projects/matthew-bowe-design-build-homepage/matthew-bowe-design-build-homepage.jpg",
+    "w": 700,
+    "h": 531
+   }
+  ]
+ },
+ {
+  "file": "mediavolution-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Mediavolution",
+  "images": [
+   {
+    "src": "assets/projects/mediavolution-homepage/mediavolution-homepage.jpg",
+    "w": 700,
+    "h": 1788
+   }
+  ]
+ },
+ {
+  "file": "metro-motor-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Metro Motor",
+  "images": [
+   {
+    "src": "assets/projects/metro-motor-homepage/metro-motor-homepage.jpg",
+    "w": 1000,
+    "h": 3471
+   }
+  ]
+ },
+ {
+  "file": "metrotalk-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Metrotalk",
+  "images": [
+   {
+    "src": "assets/projects/metrotalk-homepage/metrotalk-homepage.jpg",
+    "w": 1000,
+    "h": 1333
+   }
+  ]
+ },
+ {
+  "file": "national-association-for-medical-direction-of-respiratory-care-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "National Association for Medical Direction of Respiratory Care",
+  "images": [
+   {
+    "src": "assets/projects/national-association-for-medical-direction-of-respiratory-care-homepage/national-association-for-medical-direction-of-respiratory-care-homepage-1.jpg",
+    "w": 1000,
+    "h": 1476
+   },
+   {
+    "src": "assets/projects/national-association-for-medical-direction-of-respiratory-care-homepage/national-association-for-medical-direction-of-respiratory-care-homepage-2.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "national-student-clearinghouse-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "National Student Clearinghouse",
+  "images": [
+   {
+    "src": "assets/projects/national-student-clearinghouse-homepage/national-student-clearinghouse-homepage.jpg",
+    "w": 1000,
+    "h": 1584
+   }
+  ]
+ },
+ {
+  "file": "nations-contractor-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Nations Contractor",
+  "images": [
+   {
+    "src": "assets/projects/nations-contractor-homepage/nations-contractor-homepage-1.jpg",
+    "w": 1000,
+    "h": 2636
+   },
+   {
+    "src": "assets/projects/nations-contractor-homepage/nations-contractor-homepage-2.jpg",
+    "w": 1000,
+    "h": 3434
+   }
+  ]
+ },
+ {
+  "file": "niquan-energy-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "NiQuan Energy",
+  "images": [
+   {
+    "src": "assets/projects/niquan-energy-homepage/niquan-energy-homepage.jpg",
+    "w": 1000,
+    "h": 1132
+   }
+  ]
+ },
+ {
+  "file": "nvers-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "NVERS",
+  "images": [
+   {
+    "src": "assets/projects/nvers-homepage/nvers-homepage.jpg",
+    "w": 1000,
+    "h": 2176
+   }
+  ]
+ },
+ {
+  "file": "old-bust-head-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Old Bust Head",
+  "images": [
+   {
+    "src": "assets/projects/old-bust-head-homepage/old-bust-head-homepage.jpg",
+    "w": 1000,
+    "h": 2174
+   }
+  ]
+ },
+ {
+  "file": "onyx-ai-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Onyx AI",
+  "images": [
+   {
+    "src": "assets/projects/onyx-ai-homepage/onyx-ai-homepage.jpg",
+    "w": 1000,
+    "h": 3355
+   }
+  ]
+ },
+ {
+  "file": "onyx-government-services-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Onyx Government Services",
+  "images": [
+   {
+    "src": "assets/projects/onyx-government-services-homepage/onyx-government-services-homepage.jpg",
+    "w": 934,
+    "h": 2080
+   }
+  ]
+ },
+ {
+  "file": "propel-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Propel",
+  "images": [
+   {
+    "src": "assets/projects/propel-homepage/propel-homepage-1.jpg",
+    "w": 1000,
+    "h": 908
+   },
+   {
+    "src": "assets/projects/propel-homepage/propel-homepage-2.jpg",
+    "w": 700,
+    "h": 952
+   }
+  ]
+ },
+ {
+  "file": "prosphere-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Prosphere",
+  "images": [
+   {
+    "src": "assets/projects/prosphere-homepage/prosphere-homepage.jpg",
+    "w": 1000,
+    "h": 1461
+   }
+  ]
+ },
+ {
+  "file": "respiratory-compromise-institute-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Respiratory Compromise Institute",
+  "images": [
+   {
+    "src": "assets/projects/respiratory-compromise-institute-homepage/respiratory-compromise-institute-homepage.jpg",
+    "w": 1000,
+    "h": 2585
+   }
+  ]
+ },
+ {
+  "file": "rightaway-storage-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "RightAway Storage",
+  "images": [
+   {
+    "src": "assets/projects/rightaway-storage-homepage/rightaway-storage-homepage.jpg",
+    "w": 1000,
+    "h": 911
+   }
+  ]
+ },
+ {
+  "file": "rosoka-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Rosoka",
+  "images": [
+   {
+    "src": "assets/projects/rosoka-homepage/rosoka-homepage.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "services-specialties-inc-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Services Specialties Inc.",
+  "images": [
+   {
+    "src": "assets/projects/services-specialties-inc-homepage/services-specialties-inc-homepage.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "silk-vision-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Silk Vision",
+  "images": [
+   {
+    "src": "assets/projects/silk-vision-homepage/silk-vision-homepage.jpg",
+    "w": 1000,
+    "h": 5840
+   }
+  ]
+ },
+ {
+  "file": "softeon-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Softeon",
+  "images": [
+   {
+    "src": "assets/projects/softeon-homepage/softeon-homepage.jpg",
+    "w": 1000,
+    "h": 3850
+   }
+  ]
+ },
+ {
+  "file": "software-ag-government-solutions-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Software AG Government Solutions",
+  "images": [
+   {
+    "src": "assets/projects/software-ag-government-solutions-homepage/software-ag-government-solutions-homepage.jpg",
+    "w": 1000,
+    "h": 1040
+   }
+  ]
+ },
+ {
+  "file": "source-one-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Source One",
+  "images": [
+   {
+    "src": "assets/projects/source-one-homepage/source-one-homepage-1.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/projects/source-one-homepage/source-one-homepage-2.jpg",
+    "w": 1000,
+    "h": 1309
+   },
+   {
+    "src": "assets/projects/source-one-homepage/source-one-homepage-3.jpg",
+    "w": 1000,
+    "h": 471
+   }
+  ]
+ },
+ {
+  "file": "strategic-products-and-services-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Strategic Products and Services",
+  "images": [
+   {
+    "src": "assets/projects/strategic-products-and-services-homepage/strategic-products-and-services-homepage.jpg",
+    "w": 1000,
+    "h": 996
+   }
+  ]
+ },
+ {
+  "file": "tabor-design-build-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Tabor Design Build",
+  "images": [
+   {
+    "src": "assets/projects/tabor-design-build-homepage/tabor-design-build-homepage.jpg",
+    "w": 1000,
+    "h": 2946
+   }
+  ]
+ },
+ {
+  "file": "talknats-com-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Talknats.com",
+  "images": [
+   {
+    "src": "assets/projects/talknats-com-homepage/talknats-com-homepage.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "team-sideline-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Team Sideline",
+  "images": [
+   {
+    "src": "assets/projects/team-sideline-homepage/team-sideline-homepage-1.jpg",
+    "w": 1000,
+    "h": 1809
+   },
+   {
+    "src": "assets/projects/team-sideline-homepage/team-sideline-homepage-2.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ]
+ },
+ {
+  "file": "tisseront-orthodontics-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Tisseront Orthodontics",
+  "images": [
+   {
+    "src": "assets/projects/tisseront-orthodontics-homepage/tisseront-orthodontics-homepage.jpg",
+    "w": 1000,
+    "h": 1581
+   }
+  ]
+ },
+ {
+  "file": "usa-nuclear-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "USA Nuclear",
+  "images": [
+   {
+    "src": "assets/projects/usa-nuclear-homepage/usa-nuclear-homepage.jpg",
+    "w": 1000,
+    "h": 2423
+   }
+  ]
+ },
+ {
+  "file": "vaughan-fincher-sotelo-pc-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Vaughan Fincher Sotelo PC",
+  "images": [
+   {
+    "src": "assets/projects/vaughan-fincher-sotelo-pc-homepage/vaughan-fincher-sotelo-pc-homepage.jpg",
+    "w": 1000,
+    "h": 1912
+   }
+  ]
+ },
+ {
+  "file": "view-apartments-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "View Apartments",
+  "images": [
+   {
+    "src": "assets/projects/view-apartments-homepage/view-apartments-homepage.jpg",
+    "w": 1000,
+    "h": 1823
+   }
+  ]
+ },
+ {
+  "file": "visallo-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "Visallo",
+  "images": [
+   {
+    "src": "assets/projects/visallo-homepage/visallo-homepage-1.jpg",
+    "w": 1000,
+    "h": 3114
+   },
+   {
+    "src": "assets/projects/visallo-homepage/visallo-homepage-2.jpg",
+    "w": 1000,
+    "h": 705
+   }
+  ]
+ },
+ {
+  "file": "vt-systems-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "VT Systems",
+  "images": [
+   {
+    "src": "assets/projects/vt-systems-homepage/vt-systems-homepage.jpg",
+    "w": 983,
+    "h": 2977
+   }
+  ]
+ },
+ {
+  "file": "wastestrategies-homepage.html",
+  "lane": "web",
+  "type": "Homepage",
+  "project": "Homepage design.",
+  "name": "WasteStrategies",
+  "images": [
+   {
+    "src": "assets/projects/wastestrategies-homepage/wastestrategies-homepage.jpg",
+    "w": 1000,
+    "h": 1175
+   }
+  ]
+ },
+ {
+  "file": "agustawestland-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "AgustaWestland",
+  "images": [
+   {
+    "src": "assets/projects/agustawestland-website-subpages/agustawestland-website-subpages.jpg",
+    "w": 1000,
+    "h": 1594
+   }
+  ]
+ },
+ {
+  "file": "alertra-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Alertra",
+  "images": [
+   {
+    "src": "assets/projects/alertra-website-subpages/alertra-website-subpages.jpg",
+    "w": 1000,
+    "h": 1339
+   }
+  ]
+ },
+ {
+  "file": "atlantic-sun-control-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Atlantic Sun Control",
+  "images": [
+   {
+    "src": "assets/projects/atlantic-sun-control-website-subpages/atlantic-sun-control-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 859
+   },
+   {
+    "src": "assets/projects/atlantic-sun-control-website-subpages/atlantic-sun-control-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 986
+   }
+  ]
+ },
+ {
+  "file": "barr-group-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Barr Group",
+  "images": [
+   {
+    "src": "assets/projects/barr-group-website-subpages/barr-group-website-subpages.jpg",
+    "w": 1000,
+    "h": 1168
+   }
+  ]
+ },
+ {
+  "file": "bonaero-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Bonaero",
+  "images": [
+   {
+    "src": "assets/projects/bonaero-website-subpages/bonaero-website-subpages.jpg",
+    "w": 700,
+    "h": 1511
+   }
+  ]
+ },
+ {
+  "file": "capitol-shine-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Capitol Shine",
+  "images": [
+   {
+    "src": "assets/projects/capitol-shine-website-subpages/capitol-shine-website-subpages.jpg",
+    "w": 1000,
+    "h": 1960
+   }
+  ]
+ },
+ {
+  "file": "casey-margenau-fine-homes-and-estates-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Casey Margenau Fine Homes & Estates",
+  "images": [
+   {
+    "src": "assets/projects/casey-margenau-fine-homes-and-estates-website-subpages/casey-margenau-fine-homes-and-estates-website-subpages.jpg",
+    "w": 1000,
+    "h": 1846
+   }
+  ]
+ },
+ {
+  "file": "center-for-vascular-medicine-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Center for Vascular Medicine",
+  "images": [
+   {
+    "src": "assets/projects/center-for-vascular-medicine-website-subpages/center-for-vascular-medicine-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 1677
+   },
+   {
+    "src": "assets/projects/center-for-vascular-medicine-website-subpages/center-for-vascular-medicine-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 2104
+   }
+  ]
+ },
+ {
+  "file": "commercial-works-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Commercial Works",
+  "images": [
+   {
+    "src": "assets/projects/commercial-works-website-subpages/commercial-works-website-subpages.jpg",
+    "w": 1000,
+    "h": 1809
+   }
+  ]
+ },
+ {
+  "file": "compliance-strategies-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Compliance Strategies",
+  "images": [
+   {
+    "src": "assets/projects/compliance-strategies-website-subpages/compliance-strategies-website-subpages.jpg",
+    "w": 1000,
+    "h": 1351
+   }
+  ]
+ },
+ {
+  "file": "crest-cleaners-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Crest Cleaners",
+  "images": [
+   {
+    "src": "assets/projects/crest-cleaners-website-subpages/crest-cleaners-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "assets/projects/crest-cleaners-website-subpages/crest-cleaners-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 1319
+   }
+  ]
+ },
+ {
+  "file": "dodge-chrome-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Dodge Chrome",
+  "images": [
+   {
+    "src": "assets/projects/dodge-chrome-website-subpages/dodge-chrome-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 1412
+   },
+   {
+    "src": "assets/projects/dodge-chrome-website-subpages/dodge-chrome-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 1404
+   }
+  ]
+ },
+ {
+  "file": "drain-defender-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Drain Defender",
+  "images": [
+   {
+    "src": "assets/projects/drain-defender-website-subpages/drain-defender-website-subpages.jpg",
+    "w": 1000,
+    "h": 2843
+   }
+  ]
+ },
+ {
+  "file": "focus-architecture-and-design-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Focus Architecture + Design",
+  "images": [
+   {
+    "src": "assets/projects/focus-architecture-and-design-website-subpages/focus-architecture-and-design-website-subpages.jpg",
+    "w": 1000,
+    "h": 1675
+   }
+  ]
+ },
+ {
+  "file": "foley-mechanical-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Foley Mechanical",
+  "images": [
+   {
+    "src": "assets/projects/foley-mechanical-website-subpages/foley-mechanical-website-subpages.jpg",
+    "w": 1000,
+    "h": 2259
+   }
+  ]
+ },
+ {
+  "file": "galilee-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Galilee",
+  "images": [
+   {
+    "src": "assets/projects/galilee-website-subpages/galilee-website-subpages.jpg",
+    "w": 1000,
+    "h": 1122
+   }
+  ]
+ },
+ {
+  "file": "gastroenterology-associates-of-northern-virginia-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Gastroenterology Associates of Northern Virginia",
+  "images": [
+   {
+    "src": "assets/projects/gastroenterology-associates-of-northern-virginia-website-subpages/gastroenterology-associates-of-northern-virginia-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 1463
+   },
+   {
+    "src": "assets/projects/gastroenterology-associates-of-northern-virginia-website-subpages/gastroenterology-associates-of-northern-virginia-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 1504
+   }
+  ]
+ },
+ {
+  "file": "integrity-m-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Integrity M",
+  "images": [
+   {
+    "src": "assets/projects/integrity-m-website-subpages/integrity-m-website-subpages.jpg",
+    "w": 1000,
+    "h": 2488
+   }
+  ]
+ },
+ {
+  "file": "it-cnp-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "IT-CNP",
+  "images": [
+   {
+    "src": "assets/projects/it-cnp-website-subpages/it-cnp-website-subpages.jpg",
+    "w": 1000,
+    "h": 2196
+   }
+  ]
+ },
+ {
+  "file": "james-hricko-architect-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "James Hricko Architect",
+  "images": [
+   {
+    "src": "assets/projects/james-hricko-architect-website-subpages/james-hricko-architect-website-subpages.jpg",
+    "w": 1000,
+    "h": 1388
+   }
+  ]
+ },
+ {
+  "file": "jrc-integrated-systems-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "JRC Integrated Systems",
+  "images": [
+   {
+    "src": "assets/projects/jrc-integrated-systems-website-subpages/jrc-integrated-systems-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 964
+   },
+   {
+    "src": "assets/projects/jrc-integrated-systems-website-subpages/jrc-integrated-systems-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 1835
+   }
+  ]
+ },
+ {
+  "file": "kandk-floor-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "K&K Floor",
+  "images": [
+   {
+    "src": "assets/projects/kandk-floor-website-subpages/kandk-floor-website-subpages.jpg",
+    "w": 1000,
+    "h": 1875
+   }
+  ]
+ },
+ {
+  "file": "launchpaw-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Launchpaw",
+  "images": [
+   {
+    "src": "assets/projects/launchpaw-website-subpages/launchpaw-website-subpages.jpg",
+    "w": 700,
+    "h": 981
+   }
+  ]
+ },
+ {
+  "file": "lowes-island-dentistry-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Lowes Island Dentistry",
+  "images": [
+   {
+    "src": "assets/projects/lowes-island-dentistry-website-subpages/lowes-island-dentistry-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 1988
+   },
+   {
+    "src": "assets/projects/lowes-island-dentistry-website-subpages/lowes-island-dentistry-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 955
+   },
+   {
+    "src": "assets/projects/lowes-island-dentistry-website-subpages/lowes-island-dentistry-website-subpages-3.jpg",
+    "w": 1000,
+    "h": 2051
+   }
+  ]
+ },
+ {
+  "file": "mason-dixon-animal-emergency-hospital-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Mason Dixon Animal Emergency Hospital",
+  "images": [
+   {
+    "src": "assets/projects/mason-dixon-animal-emergency-hospital-website-subpages/mason-dixon-animal-emergency-hospital-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 789
+   },
+   {
+    "src": "assets/projects/mason-dixon-animal-emergency-hospital-website-subpages/mason-dixon-animal-emergency-hospital-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 1712
+   }
+  ]
+ },
+ {
+  "file": "matthew-bowe-design-build-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Matthew Bowe Design Build",
+  "images": [
+   {
+    "src": "assets/projects/matthew-bowe-design-build-website-subpages/matthew-bowe-design-build-website-subpages-1.jpg",
+    "w": 700,
+    "h": 1233
+   },
+   {
+    "src": "assets/projects/matthew-bowe-design-build-website-subpages/matthew-bowe-design-build-website-subpages-2.jpg",
+    "w": 700,
+    "h": 959
+   },
+   {
+    "src": "assets/projects/matthew-bowe-design-build-website-subpages/matthew-bowe-design-build-website-subpages-3.jpg",
+    "w": 700,
+    "h": 1179
+   }
+  ]
+ },
+ {
+  "file": "metro-motor-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Metro Motor",
+  "images": [
+   {
+    "src": "assets/projects/metro-motor-website-subpages/metro-motor-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 835
+   },
+   {
+    "src": "assets/projects/metro-motor-website-subpages/metro-motor-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 980
+   }
+  ]
+ },
+ {
+  "file": "metrotalk-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Metrotalk",
+  "images": [
+   {
+    "src": "assets/projects/metrotalk-website-subpages/metrotalk-website-subpages.jpg",
+    "w": 1000,
+    "h": 1899
+   }
+  ]
+ },
+ {
+  "file": "national-association-for-medical-direction-of-respiratory-care-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "National Association for Medical Direction of Respiratory Care",
+  "images": [
+   {
+    "src": "assets/projects/national-association-for-medical-direction-of-respiratory-care-website-subpages/national-association-for-medical-direction-of-respiratory-care-website-subpages.jpg",
+    "w": 1000,
+    "h": 1340
+   }
+  ]
+ },
+ {
+  "file": "nvers-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "NVERS",
+  "images": [
+   {
+    "src": "assets/projects/nvers-website-subpages/nvers-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "assets/projects/nvers-website-subpages/nvers-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ]
+ },
+ {
+  "file": "old-bust-head-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Old Bust Head",
+  "images": [
+   {
+    "src": "assets/projects/old-bust-head-website-subpages/old-bust-head-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 969
+   },
+   {
+    "src": "assets/projects/old-bust-head-website-subpages/old-bust-head-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 969
+   }
+  ]
+ },
+ {
+  "file": "prosphere-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Prosphere",
+  "images": [
+   {
+    "src": "assets/projects/prosphere-website-subpages/prosphere-website-subpages.jpg",
+    "w": 1000,
+    "h": 1635
+   }
+  ]
+ },
+ {
+  "file": "respiratory-compromise-institute-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Respiratory Compromise Institute",
+  "images": [
+   {
+    "src": "assets/projects/respiratory-compromise-institute-website-subpages/respiratory-compromise-institute-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 2108
+   },
+   {
+    "src": "assets/projects/respiratory-compromise-institute-website-subpages/respiratory-compromise-institute-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 2013
+   }
+  ]
+ },
+ {
+  "file": "rightaway-storage-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "RightAway Storage",
+  "images": [
+   {
+    "src": "assets/projects/rightaway-storage-website-subpages/rightaway-storage-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 597
+   },
+   {
+    "src": "assets/projects/rightaway-storage-website-subpages/rightaway-storage-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 666
+   }
+  ]
+ },
+ {
+  "file": "rosoka-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Rosoka",
+  "images": [
+   {
+    "src": "assets/projects/rosoka-website-subpages/rosoka-website-subpages.jpg",
+    "w": 1000,
+    "h": 2351
+   }
+  ]
+ },
+ {
+  "file": "scott-long-construction-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Scott Long Construction",
+  "images": [
+   {
+    "src": "assets/projects/scott-long-construction-website-subpages/scott-long-construction-website-subpages.jpg",
+    "w": 700,
+    "h": 690
+   }
+  ]
+ },
+ {
+  "file": "services-specialties-inc-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Services Specialties Inc.",
+  "images": [
+   {
+    "src": "assets/projects/services-specialties-inc-website-subpages/services-specialties-inc-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/projects/services-specialties-inc-website-subpages/services-specialties-inc-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 3105
+   },
+   {
+    "src": "assets/projects/services-specialties-inc-website-subpages/services-specialties-inc-website-subpages-3.jpg",
+    "w": 1000,
+    "h": 476
+   }
+  ]
+ },
+ {
+  "file": "softeon-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Softeon",
+  "images": [
+   {
+    "src": "assets/projects/softeon-website-subpages/softeon-website-subpages.jpg",
+    "w": 1000,
+    "h": 3395
+   }
+  ]
+ },
+ {
+  "file": "source-one-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Source One",
+  "images": [
+   {
+    "src": "assets/projects/source-one-website-subpages/source-one-website-subpages.jpg",
+    "w": 1000,
+    "h": 2610
+   }
+  ]
+ },
+ {
+  "file": "suitebriar-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Suitebriar",
+  "images": [
+   {
+    "src": "assets/projects/suitebriar-website-subpages/suitebriar-website-subpages.jpg",
+    "w": 1000,
+    "h": 1345
+   }
+  ]
+ },
+ {
+  "file": "team-sideline-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Team Sideline",
+  "images": [
+   {
+    "src": "assets/projects/team-sideline-website-subpages/team-sideline-website-subpages.jpg",
+    "w": 1000,
+    "h": 1289
+   }
+  ]
+ },
+ {
+  "file": "tisseront-orthodontics-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Tisseront Orthodontics",
+  "images": [
+   {
+    "src": "assets/projects/tisseront-orthodontics-website-subpages/tisseront-orthodontics-website-subpages.jpg",
+    "w": 1000,
+    "h": 1340
+   }
+  ]
+ },
+ {
+  "file": "usa-nuclear-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "USA Nuclear",
+  "images": [
+   {
+    "src": "assets/projects/usa-nuclear-website-subpages/usa-nuclear-website-subpages-1.jpg",
+    "w": 1000,
+    "h": 1864
+   },
+   {
+    "src": "assets/projects/usa-nuclear-website-subpages/usa-nuclear-website-subpages-2.jpg",
+    "w": 1000,
+    "h": 2757
+   }
+  ]
+ },
+ {
+  "file": "vaughan-fincher-sotelo-pc-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Vaughan Fincher Sotelo PC",
+  "images": [
+   {
+    "src": "assets/projects/vaughan-fincher-sotelo-pc-website-subpages/vaughan-fincher-sotelo-pc-website-subpages.jpg",
+    "w": 1000,
+    "h": 961
+   }
+  ]
+ },
+ {
+  "file": "view-apartments-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "View Apartments",
+  "images": [
+   {
+    "src": "assets/projects/view-apartments-website-subpages/view-apartments-website-subpages.jpg",
+    "w": 1000,
+    "h": 3979
+   }
+  ]
+ },
+ {
+  "file": "visallo-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "Visallo",
+  "images": [
+   {
+    "src": "assets/projects/visallo-website-subpages/visallo-website-subpages.jpg",
+    "w": 1000,
+    "h": 657
+   }
+  ]
+ },
+ {
+  "file": "vt-systems-website-subpages.html",
+  "lane": "web",
+  "type": "Website subpages",
+  "project": "Website subpage design.",
+  "name": "VT Systems",
+  "images": [
+   {
+    "src": "assets/projects/vt-systems-website-subpages/vt-systems-website-subpages.jpg",
+    "w": 1000,
+    "h": 1355
+   }
+  ]
+ },
+ {
+  "file": "fortitude-app.html",
+  "lane": "web",
+  "type": "App",
+  "project": "App design.",
+  "name": "Fortitude",
+  "images": [
+   {
+    "src": "assets/projects/fortitude-app/fortitude-app.jpg",
+    "w": 1000,
+    "h": 1156
+   }
+  ]
+ },
+ {
+  "file": "higher-admission-app.html",
+  "lane": "web",
+  "type": "App",
+  "project": "App design.",
+  "name": "Higher Admission",
+  "images": [
+   {
+    "src": "assets/projects/higher-admission-app/higher-admission-app.jpg",
+    "w": 1000,
+    "h": 748
+   }
+  ]
+ },
+ {
+  "file": "propel-app.html",
+  "lane": "web",
+  "type": "App",
+  "project": "App design.",
+  "name": "Propel",
+  "images": [
+   {
+    "src": "assets/projects/propel-app/propel-app-1.jpg",
+    "w": 700,
+    "h": 914
+   },
+   {
+    "src": "assets/projects/propel-app/propel-app-2.jpg",
+    "w": 700,
+    "h": 952
+   }
+  ]
+ },
+ {
+  "file": "services-specialties-inc-app.html",
+  "lane": "web",
+  "type": "App",
+  "project": "App design.",
+  "name": "Services Specialties Inc.",
+  "images": [
+   {
+    "src": "assets/projects/services-specialties-inc-app/services-specialties-inc-app.jpg",
+    "w": 1000,
+    "h": 971
+   }
+  ]
+ },
+ {
+  "file": "vt-systems-app.html",
+  "lane": "web",
+  "type": "App",
+  "project": "App design.",
+  "name": "VT Systems",
+  "images": [
+   {
+    "src": "assets/projects/vt-systems-app/vt-systems-app.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "boneal-website-pages.html",
+  "lane": "web",
+  "type": "Website pages",
+  "project": "Website page design.",
+  "name": "Boneal",
+  "images": [
+   {
+    "src": "assets/projects/boneal-website-pages/boneal-website-pages.jpg",
+    "w": 1000,
+    "h": 2821
+   }
+  ]
+ },
+ {
+  "file": "crest-cleaners-website-pages.html",
+  "lane": "web",
+  "type": "Website pages",
+  "project": "Website page design.",
+  "name": "Crest Cleaners",
+  "images": [
+   {
+    "src": "assets/projects/crest-cleaners-website-pages/crest-cleaners-website-pages.jpg",
+    "w": 1000,
+    "h": 3124
+   }
+  ]
+ },
+ {
+  "file": "diamond-building-services-website-pages.html",
+  "lane": "web",
+  "type": "Website pages",
+  "project": "Website page design.",
+  "name": "Diamond Building Services",
+  "images": [
+   {
+    "src": "assets/projects/diamond-building-services-website-pages/diamond-building-services-website-pages.jpg",
+    "w": 1000,
+    "h": 830
+   }
+  ]
+ },
+ {
+  "file": "govdatahosting-website-pages.html",
+  "lane": "web",
+  "type": "Website pages",
+  "project": "Website page design.",
+  "name": "GovDataHosting",
+  "images": [
+   {
+    "src": "assets/projects/govdatahosting-website-pages/govdatahosting-website-pages-1.jpg",
+    "w": 1000,
+    "h": 2432
+   },
+   {
+    "src": "assets/projects/govdatahosting-website-pages/govdatahosting-website-pages-2.jpg",
+    "w": 1000,
+    "h": 849
+   },
+   {
+    "src": "assets/projects/govdatahosting-website-pages/govdatahosting-website-pages-3.jpg",
+    "w": 1000,
+    "h": 743
+   }
+  ]
+ },
+ {
+  "file": "agustawestland-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "AgustaWestland",
+  "images": [
+   {
+    "src": "assets/projects/agustawestland-logo/agustawestland-logo.jpg",
+    "w": 1000,
+    "h": 698
+   }
+  ]
+ },
+ {
+  "file": "alertra-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Alertra",
+  "images": [
+   {
+    "src": "assets/projects/alertra-logo/alertra-logo.jpg",
+    "w": 1000,
+    "h": 403
+   }
+  ]
+ },
+ {
+  "file": "beantree-learning-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Beantree Learning",
+  "images": [
+   {
+    "src": "assets/projects/beantree-learning-logo/beantree-learning-logo.jpg",
+    "w": 1000,
+    "h": 769
+   }
+  ]
+ },
+ {
+  "file": "bluespring-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Bluespring",
+  "images": [
+   {
+    "src": "assets/projects/bluespring-logo/bluespring-logo.jpg",
+    "w": 1000,
+    "h": 607
+   }
+  ]
+ },
+ {
+  "file": "bonedge-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "BonEDGE",
+  "images": [
+   {
+    "src": "assets/projects/bonedge-logo/bonedge-logo.jpg",
+    "w": 1000,
+    "h": 646
+   }
+  ]
+ },
+ {
+  "file": "bonaero-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Bonaero",
+  "images": [
+   {
+    "src": "assets/projects/bonaero-logo/bonaero-logo.jpg",
+    "w": 1000,
+    "h": 746
+   }
+  ]
+ },
+ {
+  "file": "compliance-strategies-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Compliance Strategies",
+  "images": [
+   {
+    "src": "assets/projects/compliance-strategies-logo/compliance-strategies-logo.jpg",
+    "w": 636,
+    "h": 432
+   }
+  ]
+ },
+ {
+  "file": "crest-cleaners-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Crest Cleaners",
+  "images": [
+   {
+    "src": "assets/projects/crest-cleaners-logo/crest-cleaners-logo.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ]
+ },
+ {
+  "file": "cygnus-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Cygnus",
+  "images": [
+   {
+    "src": "assets/projects/cygnus-logo/cygnus-logo-1.jpg",
+    "w": 1000,
+    "h": 721
+   },
+   {
+    "src": "assets/projects/cygnus-logo/cygnus-logo-2.jpg",
+    "w": 1000,
+    "h": 637
+   }
+  ]
+ },
+ {
+  "file": "diamond-building-services-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Diamond Building Services",
+  "images": [
+   {
+    "src": "assets/projects/diamond-building-services-logo/diamond-building-services-logo.jpg",
+    "w": 600,
+    "h": 251
+   }
+  ]
+ },
+ {
+  "file": "dodge-chrome-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Dodge Chrome",
+  "images": [
+   {
+    "src": "assets/projects/dodge-chrome-logo/dodge-chrome-logo.jpg",
+    "w": 1000,
+    "h": 742
+   }
+  ]
+ },
+ {
+  "file": "drain-defender-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Drain Defender",
+  "images": [
+   {
+    "src": "assets/projects/drain-defender-logo/drain-defender-logo.jpg",
+    "w": 1000,
+    "h": 791
+   }
+  ]
+ },
+ {
+  "file": "evolutionary-tree-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Evolutionary Tree",
+  "images": [
+   {
+    "src": "assets/projects/evolutionary-tree-logo/evolutionary-tree-logo-1.jpg",
+    "w": 1000,
+    "h": 579
+   },
+   {
+    "src": "assets/projects/evolutionary-tree-logo/evolutionary-tree-logo-2.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "fed-financial-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Fed Financial",
+  "images": [
+   {
+    "src": "assets/projects/fed-financial-logo/fed-financial-logo.jpg",
+    "w": 714,
+    "h": 585
+   }
+  ]
+ },
+ {
+  "file": "focus-architecture-and-design-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Focus Architecture + Design",
+  "images": [
+   {
+    "src": "assets/projects/focus-architecture-and-design-logo/focus-architecture-and-design-logo.jpg",
+    "w": 1000,
+    "h": 546
+   }
+  ]
+ },
+ {
+  "file": "galilee-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Galilee",
+  "images": [
+   {
+    "src": "assets/projects/galilee-logo/galilee-logo.jpg",
+    "w": 1000,
+    "h": 562
+   }
+  ]
+ },
+ {
+  "file": "gastroenterology-associates-of-northern-virginia-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Gastroenterology Associates of Northern Virginia",
+  "images": [
+   {
+    "src": "assets/projects/gastroenterology-associates-of-northern-virginia-logo/gastroenterology-associates-of-northern-virginia-logo-1.jpg",
+    "w": 995,
+    "h": 682
+   },
+   {
+    "src": "assets/projects/gastroenterology-associates-of-northern-virginia-logo/gastroenterology-associates-of-northern-virginia-logo-2.jpg",
+    "w": 776,
+    "h": 280
+   }
+  ]
+ },
+ {
+  "file": "integrity-m-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Integrity M",
+  "images": [
+   {
+    "src": "assets/projects/integrity-m-logo/integrity-m-logo.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "jackwax-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Jackwax",
+  "images": [
+   {
+    "src": "assets/projects/jackwax-logo/jackwax-logo.jpg",
+    "w": 700,
+    "h": 480
+   }
+  ]
+ },
+ {
+  "file": "james-hricko-architect-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "James Hricko Architect",
+  "images": [
+   {
+    "src": "assets/projects/james-hricko-architect-logo/james-hricko-architect-logo.jpg",
+    "w": 1000,
+    "h": 750
+   }
+  ]
+ },
+ {
+  "file": "knowesis-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Knowesis",
+  "images": [
+   {
+    "src": "assets/projects/knowesis-logo/knowesis-logo.jpg",
+    "w": 636,
+    "h": 432
+   }
+  ]
+ },
+ {
+  "file": "la-pupusa-loca-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "La Pupusa Loca",
+  "images": [
+   {
+    "src": "assets/projects/la-pupusa-loca-logo/la-pupusa-loca-logo-1.jpg",
+    "w": 1000,
+    "h": 663
+   },
+   {
+    "src": "assets/projects/la-pupusa-loca-logo/la-pupusa-loca-logo-2.jpg",
+    "w": 700,
+    "h": 480
+   }
+  ]
+ },
+ {
+  "file": "launchpaw-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Launchpaw",
+  "images": [
+   {
+    "src": "assets/projects/launchpaw-logo/launchpaw-logo-1.jpg",
+    "w": 1000,
+    "h": 719
+   },
+   {
+    "src": "assets/projects/launchpaw-logo/launchpaw-logo-2.jpg",
+    "w": 1000,
+    "h": 645
+   }
+  ]
+ },
+ {
+  "file": "lowes-island-dentistry-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Lowes Island Dentistry",
+  "images": [
+   {
+    "src": "assets/projects/lowes-island-dentistry-logo/lowes-island-dentistry-logo.jpg",
+    "w": 1000,
+    "h": 686
+   }
+  ]
+ },
+ {
+  "file": "mediavolution-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Mediavolution",
+  "images": [
+   {
+    "src": "assets/projects/mediavolution-logo/mediavolution-logo.jpg",
+    "w": 636,
+    "h": 432
+   }
+  ]
+ },
+ {
+  "file": "national-association-for-medical-direction-of-respiratory-care-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "National Association for Medical Direction of Respiratory Care",
+  "images": [
+   {
+    "src": "assets/projects/national-association-for-medical-direction-of-respiratory-care-logo/national-association-for-medical-direction-of-respiratory-care-logo.jpg",
+    "w": 1000,
+    "h": 640
+   }
+  ]
+ },
+ {
+  "file": "national-student-clearinghouse-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "National Student Clearinghouse",
+  "images": [
+   {
+    "src": "assets/projects/national-student-clearinghouse-logo/national-student-clearinghouse-logo.jpg",
+    "w": 700,
+    "h": 480
+   }
+  ]
+ },
+ {
+  "file": "nations-contractor-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Nations Contractor",
+  "images": [
+   {
+    "src": "assets/projects/nations-contractor-logo/nations-contractor-logo.jpg",
+    "w": 1000,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "file": "niquan-energy-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "NiQuan Energy",
+  "images": [
+   {
+    "src": "assets/projects/niquan-energy-logo/niquan-energy-logo.jpg",
+    "w": 502,
+    "h": 898
+   }
+  ]
+ },
+ {
+  "file": "onyx-government-services-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Onyx Government Services",
+  "images": [
+   {
+    "src": "assets/projects/onyx-government-services-logo/onyx-government-services-logo.jpg",
+    "w": 1000,
+    "h": 531
+   }
+  ]
+ },
+ {
+  "file": "propel-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Propel",
+  "images": [
+   {
+    "src": "assets/projects/propel-logo/propel-logo.jpg",
+    "w": 1000,
+    "h": 1282
+   }
+  ]
+ },
+ {
+  "file": "prosphere-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Prosphere",
+  "images": [
+   {
+    "src": "assets/projects/prosphere-logo/prosphere-logo.jpg",
+    "w": 1000,
+    "h": 691
+   }
+  ]
+ },
+ {
+  "file": "respiratory-compromise-institute-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Respiratory Compromise Institute",
+  "images": [
+   {
+    "src": "assets/projects/respiratory-compromise-institute-logo/respiratory-compromise-institute-logo.jpg",
+    "w": 1000,
+    "h": 644
+   }
+  ]
+ },
+ {
+  "file": "rightaway-storage-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "RightAway Storage",
+  "images": [
+   {
+    "src": "assets/projects/rightaway-storage-logo/rightaway-storage-logo.jpg",
+    "w": 700,
+    "h": 480
+   }
+  ]
+ },
+ {
+  "file": "rosoka-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Rosoka",
+  "images": [
+   {
+    "src": "assets/projects/rosoka-logo/rosoka-logo.jpg",
+    "w": 1000,
+    "h": 718
+   }
+  ]
+ },
+ {
+  "file": "scott-long-construction-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Scott Long Construction",
+  "images": [
+   {
+    "src": "assets/projects/scott-long-construction-logo/scott-long-construction-logo.jpg",
+    "w": 636,
+    "h": 432
+   }
+  ]
+ },
+ {
+  "file": "spring-cove-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Spring Cove",
+  "images": [
+   {
+    "src": "assets/projects/spring-cove-logo/spring-cove-logo.jpg",
+    "w": 1000,
+    "h": 810
+   }
+  ]
+ },
+ {
+  "file": "suitebriar-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Suitebriar",
+  "images": [
+   {
+    "src": "assets/projects/suitebriar-logo/suitebriar-logo.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "talknats-com-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "Talknats.com",
+  "images": [
+   {
+    "src": "assets/projects/talknats-com-logo/talknats-com-logo.jpg",
+    "w": 700,
+    "h": 480
+   }
+  ]
+ },
+ {
+  "file": "view-apartments-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "View Apartments",
+  "images": [
+   {
+    "src": "assets/projects/view-apartments-logo/view-apartments-logo.jpg",
+    "w": 1000,
+    "h": 964
+   }
+  ]
+ },
+ {
+  "file": "wastestrategies-logo.html",
+  "lane": "branding",
+  "type": "Logo",
+  "project": "Logo design.",
+  "name": "WasteStrategies",
+  "images": [
+   {
+    "src": "assets/projects/wastestrategies-logo/wastestrategies-logo.jpg",
+    "w": 636,
+    "h": 432
+   }
+  ]
+ },
+ {
+  "file": "apogee-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Apogee",
+  "images": [
+   {
+    "src": "assets/projects/apogee-brochures-and-print/apogee-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 573
+   },
+   {
+    "src": "assets/projects/apogee-brochures-and-print/apogee-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 380
+   }
+  ]
+ },
+ {
+  "file": "argias-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Argias",
+  "images": [
+   {
+    "src": "assets/projects/argias-brochures-and-print/argias-brochures-and-print-1.jpg",
+    "w": 700,
+    "h": 525
+   },
+   {
+    "src": "assets/projects/argias-brochures-and-print/argias-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 1229
+   },
+   {
+    "src": "assets/projects/argias-brochures-and-print/argias-brochures-and-print-3.jpg",
+    "w": 1000,
+    "h": 393
+   },
+   {
+    "src": "assets/projects/argias-brochures-and-print/argias-brochures-and-print-4.jpg",
+    "w": 1000,
+    "h": 1628
+   },
+   {
+    "src": "assets/projects/argias-brochures-and-print/argias-brochures-and-print-5.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "audit-pro-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Audit Pro",
+  "images": [
+   {
+    "src": "assets/projects/audit-pro-brochures-and-print/audit-pro-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "barr-group-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Barr Group",
+  "images": [
+   {
+    "src": "assets/projects/barr-group-brochures-and-print/barr-group-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 436
+   },
+   {
+    "src": "assets/projects/barr-group-brochures-and-print/barr-group-brochures-and-print-2.jpg",
+    "w": 700,
+    "h": 485
+   }
+  ]
+ },
+ {
+  "file": "beantree-learning-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Beantree Learning",
+  "images": [
+   {
+    "src": "assets/projects/beantree-learning-brochures-and-print/beantree-learning-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 1048
+   }
+  ]
+ },
+ {
+  "file": "bluespring-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Bluespring",
+  "images": [
+   {
+    "src": "assets/projects/bluespring-brochures-and-print/bluespring-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 807
+   }
+  ]
+ },
+ {
+  "file": "bonaero-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Bonaero",
+  "images": [
+   {
+    "src": "assets/projects/bonaero-brochures-and-print/bonaero-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 500
+   }
+  ]
+ },
+ {
+  "file": "cellf-bio-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Cellf Bio",
+  "images": [
+   {
+    "src": "assets/projects/cellf-bio-brochures-and-print/cellf-bio-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 2165
+   },
+   {
+    "src": "assets/projects/cellf-bio-brochures-and-print/cellf-bio-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 686
+   },
+   {
+    "src": "assets/projects/cellf-bio-brochures-and-print/cellf-bio-brochures-and-print-3.jpg",
+    "w": 1000,
+    "h": 1294
+   },
+   {
+    "src": "assets/projects/cellf-bio-brochures-and-print/cellf-bio-brochures-and-print-4.jpg",
+    "w": 1000,
+    "h": 1294
+   },
+   {
+    "src": "assets/projects/cellf-bio-brochures-and-print/cellf-bio-brochures-and-print-5.jpg",
+    "w": 864,
+    "h": 1296
+   }
+  ]
+ },
+ {
+  "file": "center-for-vascular-medicine-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Center for Vascular Medicine",
+  "images": [
+   {
+    "src": "assets/projects/center-for-vascular-medicine-brochures-and-print/center-for-vascular-medicine-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 2679
+   },
+   {
+    "src": "assets/projects/center-for-vascular-medicine-brochures-and-print/center-for-vascular-medicine-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 563
+   }
+  ]
+ },
+ {
+  "file": "codan-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Codan",
+  "images": [
+   {
+    "src": "assets/projects/codan-brochures-and-print/codan-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/projects/codan-brochures-and-print/codan-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 1107
+   },
+   {
+    "src": "assets/projects/codan-brochures-and-print/codan-brochures-and-print-3.jpg",
+    "w": 1000,
+    "h": 750
+   }
+  ]
+ },
+ {
+  "file": "commercial-works-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Commercial Works",
+  "images": [
+   {
+    "src": "assets/projects/commercial-works-brochures-and-print/commercial-works-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 727
+   },
+   {
+    "src": "assets/projects/commercial-works-brochures-and-print/commercial-works-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 721
+   },
+   {
+    "src": "assets/projects/commercial-works-brochures-and-print/commercial-works-brochures-and-print-3.jpg",
+    "w": 700,
+    "h": 525
+   }
+  ]
+ },
+ {
+  "file": "crest-cleaners-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Crest Cleaners",
+  "images": [
+   {
+    "src": "assets/projects/crest-cleaners-brochures-and-print/crest-cleaners-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 1255
+   },
+   {
+    "src": "assets/projects/crest-cleaners-brochures-and-print/crest-cleaners-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 546
+   },
+   {
+    "src": "assets/projects/crest-cleaners-brochures-and-print/crest-cleaners-brochures-and-print-3.jpg",
+    "w": 1000,
+    "h": 662
+   },
+   {
+    "src": "assets/projects/crest-cleaners-brochures-and-print/crest-cleaners-brochures-and-print-4.jpg",
+    "w": 1000,
+    "h": 750
+   },
+   {
+    "src": "assets/projects/crest-cleaners-brochures-and-print/crest-cleaners-brochures-and-print-5.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ]
+ },
+ {
+  "file": "ct-americas-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "CT Americas",
+  "images": [
+   {
+    "src": "assets/projects/ct-americas-brochures-and-print/ct-americas-brochures-and-print.jpg",
+    "w": 700,
+    "h": 1426
+   }
+  ]
+ },
+ {
+  "file": "dodge-chrome-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Dodge Chrome",
+  "images": [
+   {
+    "src": "assets/projects/dodge-chrome-brochures-and-print/dodge-chrome-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/projects/dodge-chrome-brochures-and-print/dodge-chrome-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 700
+   }
+  ]
+ },
+ {
+  "file": "dons-pizza-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Don’s Pizza",
+  "images": [
+   {
+    "src": "assets/projects/dons-pizza-brochures-and-print/dons-pizza-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "assets/projects/dons-pizza-brochures-and-print/dons-pizza-brochures-and-print-2.jpg",
+    "w": 900,
+    "h": 900
+   },
+   {
+    "src": "assets/projects/dons-pizza-brochures-and-print/dons-pizza-brochures-and-print-3.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "assets/projects/dons-pizza-brochures-and-print/dons-pizza-brochures-and-print-4.jpg",
+    "w": 983,
+    "h": 655
+   }
+  ]
+ },
+ {
+  "file": "drain-defender-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Drain Defender",
+  "images": [
+   {
+    "src": "assets/projects/drain-defender-brochures-and-print/drain-defender-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/projects/drain-defender-brochures-and-print/drain-defender-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 1514
+   }
+  ]
+ },
+ {
+  "file": "evolutionary-tree-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Evolutionary Tree",
+  "images": [
+   {
+    "src": "assets/projects/evolutionary-tree-brochures-and-print/evolutionary-tree-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 929
+   }
+  ]
+ },
+ {
+  "file": "fed-financial-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Fed Financial",
+  "images": [
+   {
+    "src": "assets/projects/fed-financial-brochures-and-print/fed-financial-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 662
+   },
+   {
+    "src": "assets/projects/fed-financial-brochures-and-print/fed-financial-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 733
+   }
+  ]
+ },
+ {
+  "file": "foley-mechanical-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Foley Mechanical",
+  "images": [
+   {
+    "src": "assets/projects/foley-mechanical-brochures-and-print/foley-mechanical-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 562
+   },
+   {
+    "src": "assets/projects/foley-mechanical-brochures-and-print/foley-mechanical-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 563
+   }
+  ]
+ },
+ {
+  "file": "galilee-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Galilee",
+  "images": [
+   {
+    "src": "assets/projects/galilee-brochures-and-print/galilee-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 647
+   },
+   {
+    "src": "assets/projects/galilee-brochures-and-print/galilee-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 647
+   },
+   {
+    "src": "assets/projects/galilee-brochures-and-print/galilee-brochures-and-print-3.jpg",
+    "w": 1000,
+    "h": 970
+   },
+   {
+    "src": "assets/projects/galilee-brochures-and-print/galilee-brochures-and-print-4.jpg",
+    "w": 1000,
+    "h": 698
+   }
+  ]
+ },
+ {
+  "file": "gastroenterology-associates-of-northern-virginia-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Gastroenterology Associates of Northern Virginia",
+  "images": [
+   {
+    "src": "assets/projects/gastroenterology-associates-of-northern-virginia-brochures-and-print/gastroenterology-associates-of-northern-virginia-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "higher-admission-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Higher Admission",
+  "images": [
+   {
+    "src": "assets/projects/higher-admission-brochures-and-print/higher-admission-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/projects/higher-admission-brochures-and-print/higher-admission-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 1330
+   }
+  ]
+ },
+ {
+  "file": "integrity-m-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Integrity M",
+  "images": [
+   {
+    "src": "assets/projects/integrity-m-brochures-and-print/integrity-m-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "iridium-communications-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Iridium Communications",
+  "images": [
+   {
+    "src": "assets/projects/iridium-communications-brochures-and-print/iridium-communications-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 1289
+   },
+   {
+    "src": "assets/projects/iridium-communications-brochures-and-print/iridium-communications-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 818
+   },
+   {
+    "src": "assets/projects/iridium-communications-brochures-and-print/iridium-communications-brochures-and-print-3.jpg",
+    "w": 1000,
+    "h": 1894
+   }
+  ]
+ },
+ {
+  "file": "jackwax-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Jackwax",
+  "images": [
+   {
+    "src": "assets/projects/jackwax-brochures-and-print/jackwax-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 638
+   },
+   {
+    "src": "assets/projects/jackwax-brochures-and-print/jackwax-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 736
+   }
+  ]
+ },
+ {
+  "file": "jrc-integrated-systems-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "JRC Integrated Systems",
+  "images": [
+   {
+    "src": "assets/projects/jrc-integrated-systems-brochures-and-print/jrc-integrated-systems-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/projects/jrc-integrated-systems-brochures-and-print/jrc-integrated-systems-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 1991
+   }
+  ]
+ },
+ {
+  "file": "launchpaw-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Launchpaw",
+  "images": [
+   {
+    "src": "assets/projects/launchpaw-brochures-and-print/launchpaw-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 584
+   }
+  ]
+ },
+ {
+  "file": "metro-motor-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Metro Motor",
+  "images": [
+   {
+    "src": "assets/projects/metro-motor-brochures-and-print/metro-motor-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/projects/metro-motor-brochures-and-print/metro-motor-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 854
+   },
+   {
+    "src": "assets/projects/metro-motor-brochures-and-print/metro-motor-brochures-and-print-3.jpg",
+    "w": 1000,
+    "h": 677
+   }
+  ]
+ },
+ {
+  "file": "metrotalk-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Metrotalk",
+  "images": [
+   {
+    "src": "assets/projects/metrotalk-brochures-and-print/metrotalk-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ]
+ },
+ {
+  "file": "national-park-foundation-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "National Park Foundation",
+  "images": [
+   {
+    "src": "assets/projects/national-park-foundation-brochures-and-print/national-park-foundation-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 1294
+   },
+   {
+    "src": "assets/projects/national-park-foundation-brochures-and-print/national-park-foundation-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 1294
+   },
+   {
+    "src": "assets/projects/national-park-foundation-brochures-and-print/national-park-foundation-brochures-and-print-3.jpg",
+    "w": 1000,
+    "h": 866
+   }
+  ]
+ },
+ {
+  "file": "nations-contractor-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Nations Contractor",
+  "images": [
+   {
+    "src": "assets/projects/nations-contractor-brochures-and-print/nations-contractor-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 394
+   },
+   {
+    "src": "assets/projects/nations-contractor-brochures-and-print/nations-contractor-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 1220
+   }
+  ]
+ },
+ {
+  "file": "niquan-energy-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "NiQuan Energy",
+  "images": [
+   {
+    "src": "assets/projects/niquan-energy-brochures-and-print/niquan-energy-brochures-and-print.jpg",
+    "w": 508,
+    "h": 900
+   }
+  ]
+ },
+ {
+  "file": "old-bust-head-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Old Bust Head",
+  "images": [
+   {
+    "src": "assets/projects/old-bust-head-brochures-and-print/old-bust-head-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ]
+ },
+ {
+  "file": "onyx-government-services-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Onyx Government Services",
+  "images": [
+   {
+    "src": "assets/projects/onyx-government-services-brochures-and-print/onyx-government-services-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 386
+   }
+  ]
+ },
+ {
+  "file": "rosoka-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Rosoka",
+  "images": [
+   {
+    "src": "assets/projects/rosoka-brochures-and-print/rosoka-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 668
+   }
+  ]
+ },
+ {
+  "file": "services-specialties-inc-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Services Specialties Inc.",
+  "images": [
+   {
+    "src": "assets/projects/services-specialties-inc-brochures-and-print/services-specialties-inc-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 1130
+   }
+  ]
+ },
+ {
+  "file": "softeon-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Softeon",
+  "images": [
+   {
+    "src": "assets/projects/softeon-brochures-and-print/softeon-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 3143
+   },
+   {
+    "src": "assets/projects/softeon-brochures-and-print/softeon-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 1486
+   },
+   {
+    "src": "assets/projects/softeon-brochures-and-print/softeon-brochures-and-print-3.jpg",
+    "w": 1000,
+    "h": 928
+   }
+  ]
+ },
+ {
+  "file": "spring-cove-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Spring Cove",
+  "images": [
+   {
+    "src": "assets/projects/spring-cove-brochures-and-print/spring-cove-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "assets/projects/spring-cove-brochures-and-print/spring-cove-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ]
+ },
+ {
+  "file": "st-michaels-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "St. Michael’s",
+  "images": [
+   {
+    "src": "assets/projects/st-michaels-brochures-and-print/st-michaels-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "assets/projects/st-michaels-brochures-and-print/st-michaels-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/projects/st-michaels-brochures-and-print/st-michaels-brochures-and-print-3.jpg",
+    "w": 1000,
+    "h": 666
+   },
+   {
+    "src": "assets/projects/st-michaels-brochures-and-print/st-michaels-brochures-and-print-4.jpg",
+    "w": 1000,
+    "h": 666
+   }
+  ]
+ },
+ {
+  "file": "suitebriar-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "Suitebriar",
+  "images": [
+   {
+    "src": "assets/projects/suitebriar-brochures-and-print/suitebriar-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 1112
+   },
+   {
+    "src": "assets/projects/suitebriar-brochures-and-print/suitebriar-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 947
+   }
+  ]
+ },
+ {
+  "file": "usa-nuclear-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "USA Nuclear",
+  "images": [
+   {
+    "src": "assets/projects/usa-nuclear-brochures-and-print/usa-nuclear-brochures-and-print-1.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "assets/projects/usa-nuclear-brochures-and-print/usa-nuclear-brochures-and-print-2.jpg",
+    "w": 1000,
+    "h": 675
+   }
+  ]
+ },
+ {
+  "file": "view-apartments-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "View Apartments",
+  "images": [
+   {
+    "src": "assets/projects/view-apartments-brochures-and-print/view-apartments-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 1200
+   }
+  ]
+ },
+ {
+  "file": "vt-systems-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "VT Systems",
+  "images": [
+   {
+    "src": "assets/projects/vt-systems-brochures-and-print/vt-systems-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "wastestrategies-brochures-and-print.html",
+  "lane": "branding",
+  "type": "Brochures & print",
+  "project": "Brochure and print design.",
+  "name": "WasteStrategies",
+  "images": [
+   {
+    "src": "assets/projects/wastestrategies-brochures-and-print/wastestrategies-brochures-and-print.jpg",
+    "w": 1000,
+    "h": 723
+   }
+  ]
+ },
+ {
+  "file": "argias-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "Argias",
+  "images": [
+   {
+    "src": "assets/projects/argias-ad-design/argias-ad-design.jpg",
+    "w": 1000,
+    "h": 665
+   }
+  ]
+ },
+ {
+  "file": "association-of-reproductive-health-professionals-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "Association of Reproductive Health Professionals",
+  "images": [
+   {
+    "src": "assets/projects/association-of-reproductive-health-professionals-ad-design/association-of-reproductive-health-professionals-ad-design-1.jpg",
+    "w": 1000,
+    "h": 563
+   },
+   {
+    "src": "assets/projects/association-of-reproductive-health-professionals-ad-design/association-of-reproductive-health-professionals-ad-design-2.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/projects/association-of-reproductive-health-professionals-ad-design/association-of-reproductive-health-professionals-ad-design-3.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/projects/association-of-reproductive-health-professionals-ad-design/association-of-reproductive-health-professionals-ad-design-4.jpg",
+    "w": 1000,
+    "h": 773
+   },
+   {
+    "src": "assets/projects/association-of-reproductive-health-professionals-ad-design/association-of-reproductive-health-professionals-ad-design-5.jpg",
+    "w": 1000,
+    "h": 1294
+   },
+   {
+    "src": "assets/projects/association-of-reproductive-health-professionals-ad-design/association-of-reproductive-health-professionals-ad-design-6.jpg",
+    "w": 1000,
+    "h": 769
+   }
+  ]
+ },
+ {
+  "file": "atlantic-sun-control-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "Atlantic Sun Control",
+  "images": [
+   {
+    "src": "assets/projects/atlantic-sun-control-ad-design/atlantic-sun-control-ad-design-1.jpg",
+    "w": 1000,
+    "h": 610
+   },
+   {
+    "src": "assets/projects/atlantic-sun-control-ad-design/atlantic-sun-control-ad-design-2.jpg",
+    "w": 1000,
+    "h": 686
+   }
+  ]
+ },
+ {
+  "file": "barr-group-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "Barr Group",
+  "images": [
+   {
+    "src": "assets/projects/barr-group-ad-design/barr-group-ad-design-1.jpg",
+    "w": 700,
+    "h": 1485
+   },
+   {
+    "src": "assets/projects/barr-group-ad-design/barr-group-ad-design-2.jpg",
+    "w": 700,
+    "h": 1524
+   }
+  ]
+ },
+ {
+  "file": "bluespring-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "Bluespring",
+  "images": [
+   {
+    "src": "assets/projects/bluespring-ad-design/bluespring-ad-design.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
+ },
+ {
+  "file": "crest-cleaners-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "Crest Cleaners",
+  "images": [
+   {
+    "src": "assets/projects/crest-cleaners-ad-design/crest-cleaners-ad-design-1.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/projects/crest-cleaners-ad-design/crest-cleaners-ad-design-2.jpg",
+    "w": 1000,
+    "h": 1259
+   },
+   {
+    "src": "assets/projects/crest-cleaners-ad-design/crest-cleaners-ad-design-3.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ]
+ },
+ {
+  "file": "ct-americas-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "CT Americas",
+  "images": [
+   {
+    "src": "assets/projects/ct-americas-ad-design/ct-americas-ad-design.jpg",
+    "w": 700,
+    "h": 1134
+   }
+  ]
+ },
+ {
+  "file": "fed-financial-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "Fed Financial",
+  "images": [
+   {
+    "src": "assets/projects/fed-financial-ad-design/fed-financial-ad-design.jpg",
+    "w": 1000,
+    "h": 2258
+   }
+  ]
+ },
+ {
+  "file": "iridium-communications-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "Iridium Communications",
+  "images": [
+   {
+    "src": "assets/projects/iridium-communications-ad-design/iridium-communications-ad-design-1.jpg",
+    "w": 1000,
+    "h": 666
+   },
+   {
+    "src": "assets/projects/iridium-communications-ad-design/iridium-communications-ad-design-2.jpg",
+    "w": 1000,
+    "h": 637
+   }
+  ]
+ },
+ {
+  "file": "kandk-floor-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "K&K Floor",
+  "images": [
+   {
+    "src": "assets/projects/kandk-floor-ad-design/kandk-floor-ad-design.jpg",
+    "w": 750,
+    "h": 771
+   }
+  ]
+ },
+ {
+  "file": "mag-america-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "MAG America",
+  "images": [
+   {
+    "src": "assets/projects/mag-america-ad-design/mag-america-ad-design-1.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/projects/mag-america-ad-design/mag-america-ad-design-2.jpg",
+    "w": 1000,
+    "h": 689
+   }
+  ]
+ },
+ {
+  "file": "morgan-stanley-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "Morgan Stanley",
+  "images": [
+   {
+    "src": "assets/projects/morgan-stanley-ad-design/morgan-stanley-ad-design.jpg",
+    "w": 1000,
+    "h": 957
+   }
+  ]
+ },
+ {
+  "file": "national-student-clearinghouse-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "National Student Clearinghouse",
+  "images": [
+   {
+    "src": "assets/projects/national-student-clearinghouse-ad-design/national-student-clearinghouse-ad-design.jpg",
+    "w": 1000,
+    "h": 666
+   }
+  ]
+ },
+ {
+  "file": "services-specialties-inc-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "Services Specialties Inc.",
+  "images": [
+   {
+    "src": "assets/projects/services-specialties-inc-ad-design/services-specialties-inc-ad-design.jpg",
+    "w": 1000,
+    "h": 683
+   }
+  ]
+ },
+ {
+  "file": "st-michaels-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "St. Michael’s",
+  "images": [
+   {
+    "src": "assets/projects/st-michaels-ad-design/st-michaels-ad-design.jpg",
+    "w": 1000,
+    "h": 666
+   }
+  ]
+ },
+ {
+  "file": "tabor-design-build-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "Tabor Design Build",
+  "images": [
+   {
+    "src": "assets/projects/tabor-design-build-ad-design/tabor-design-build-ad-design.jpg",
+    "w": 1000,
+    "h": 520
+   }
+  ]
+ },
+ {
+  "file": "team-sideline-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "Team Sideline",
+  "images": [
+   {
+    "src": "assets/projects/team-sideline-ad-design/team-sideline-ad-design-1.jpg",
+    "w": 1000,
+    "h": 1129
+   },
+   {
+    "src": "assets/projects/team-sideline-ad-design/team-sideline-ad-design-2.jpg",
+    "w": 1000,
+    "h": 1264
+   }
+  ]
+ },
+ {
+  "file": "tisseront-orthodontics-ad-design.html",
+  "lane": "branding",
+  "type": "Ad design",
+  "project": "Ad design.",
+  "name": "Tisseront Orthodontics",
+  "images": [
+   {
+    "src": "assets/projects/tisseront-orthodontics-ad-design/tisseront-orthodontics-ad-design.jpg",
+    "w": 1000,
+    "h": 941
+   }
+  ]
+ },
+ {
+  "file": "audit-pro-signage-and-wall-art.html",
+  "lane": "branding",
+  "type": "Signage & wall art",
+  "project": "Signage and wall art.",
+  "name": "Audit Pro",
+  "images": [
+   {
+    "src": "assets/projects/audit-pro-signage-and-wall-art/audit-pro-signage-and-wall-art.jpg",
+    "w": 1000,
+    "h": 670
+   }
+  ]
+ },
+ {
+  "file": "cellf-bio-signage-and-wall-art.html",
+  "lane": "branding",
+  "type": "Signage & wall art",
+  "project": "Signage and wall art.",
+  "name": "Cellf Bio",
+  "images": [
+   {
+    "src": "assets/projects/cellf-bio-signage-and-wall-art/cellf-bio-signage-and-wall-art.jpg",
+    "w": 1000,
+    "h": 1338
+   }
+  ]
+ },
+ {
+  "file": "jackwax-signage-and-wall-art.html",
+  "lane": "branding",
+  "type": "Signage & wall art",
+  "project": "Signage and wall art.",
+  "name": "Jackwax",
+  "images": [
+   {
+    "src": "assets/projects/jackwax-signage-and-wall-art/jackwax-signage-and-wall-art.jpg",
+    "w": 1000,
+    "h": 1151
+   }
+  ]
+ },
+ {
+  "file": "jrc-integrated-systems-signage-and-wall-art.html",
+  "lane": "branding",
+  "type": "Signage & wall art",
+  "project": "Signage and wall art.",
+  "name": "JRC Integrated Systems",
+  "images": [
+   {
+    "src": "assets/projects/jrc-integrated-systems-signage-and-wall-art/jrc-integrated-systems-signage-and-wall-art.jpg",
+    "w": 1000,
+    "h": 849
+   }
+  ]
+ },
+ {
+  "file": "silk-vision-signage-and-wall-art.html",
+  "lane": "branding",
+  "type": "Signage & wall art",
+  "project": "Signage and wall art.",
+  "name": "Silk Vision",
+  "images": [
+   {
+    "src": "assets/projects/silk-vision-signage-and-wall-art/silk-vision-signage-and-wall-art.jpg",
+    "w": 1000,
+    "h": 641
+   }
+  ]
+ },
+ {
+  "file": "ct-americas-social-media.html",
+  "lane": "social",
+  "type": "Social media",
+  "project": "Social media design.",
+  "name": "CT Americas",
+  "images": [
+   {
+    "src": "assets/projects/ct-americas-social-media/ct-americas-social-media.jpg",
+    "w": 828,
+    "h": 315
+   }
+  ]
+ },
+ {
+  "file": "mason-dixon-animal-emergency-hospital-social-media.html",
+  "lane": "social",
+  "type": "Social media",
+  "project": "Social media design.",
+  "name": "Mason Dixon Animal Emergency Hospital",
+  "images": [
+   {
+    "src": "assets/projects/mason-dixon-animal-emergency-hospital-social-media/mason-dixon-animal-emergency-hospital-social-media.jpg",
+    "w": 1000,
+    "h": 694
+   }
+  ]
+ },
+ {
+  "file": "nations-contractor-social-media.html",
+  "lane": "social",
+  "type": "Social media",
+  "project": "Social media design.",
+  "name": "Nations Contractor",
+  "images": [
+   {
+    "src": "assets/projects/nations-contractor-social-media/nations-contractor-social-media.jpg",
+    "w": 1000,
+    "h": 500
+   }
+  ]
+ },
+ {
+  "file": "onyx-government-services-social-media.html",
+  "lane": "social",
+  "type": "Social media",
+  "project": "Social media design.",
+  "name": "Onyx Government Services",
+  "images": [
+   {
+    "src": "assets/projects/onyx-government-services-social-media/onyx-government-services-social-media-1.jpg",
+    "w": 1000,
+    "h": 500
+   },
+   {
+    "src": "assets/projects/onyx-government-services-social-media/onyx-government-services-social-media-2.jpg",
+    "w": 1000,
+    "h": 565
+   }
+  ]
+ },
+ {
+  "file": "team-sideline-social-media.html",
+  "lane": "social",
+  "type": "Social media",
+  "project": "Social media design.",
+  "name": "Team Sideline",
+  "images": [
+   {
+    "src": "assets/projects/team-sideline-social-media/team-sideline-social-media.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ]
+ },
+ {
+  "file": "usa-nuclear-social-media.html",
+  "lane": "social",
+  "type": "Social media",
+  "project": "Social media design.",
+  "name": "USA Nuclear",
+  "images": [
+   {
+    "src": "assets/projects/usa-nuclear-social-media/usa-nuclear-social-media.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ]
+ }
+]

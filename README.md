@@ -6,12 +6,16 @@ set in the portfolio's own type, colour and motion. A website page carries the
 project's own build, running in a frame: the whole homepage drifting down by
 itself so its scroll animations play, live to the pointer after a click, and
 switchable between desktop and mobile. A branding page shows the mark, the
-pieces or the photographed print work, with the palette and type.
+pieces or the photographed print work, with the palette and type. A gallery
+page shows a project delivered as images — screenshots, mockups, photographs —
+each at its own size and opening full size.
 
 The pages are listed on the main portfolio's grid (`portfolio-iwc`, built from
 its `works/` folders); this site has no list of its own, and its root address
 sends a visitor on to the portfolio. A page lives at
 `https://imageworksc.github.io/individual-portfolio/<page>.html`.
+
+The pages built by hand:
 
 | Page | Project |
 |---|---|
@@ -37,8 +41,15 @@ sends a visitor on to the portfolio. A page lives at
 | [`govdatahosting-business-cards.html`](govdatahosting-business-cards.html) | GovDataHosting: business cards and icons |
 | [`silk-vision-brochure.html`](silk-vision-brochure.html) | Silk Vision: LASIK brochure |
 
-"Next project" walks the pages in the order above, and the last leads back to
-the first. `option-9.html`, Crown Point's old address, redirects to
+Then 237 gallery pages, one per client and kind of work, named
+`<client>-<type>.html` (`apogee-homepage.html`, `jackwax-logo.html`…) and listed
+in `tools/projects.json`. They come from the "Portfolio 2026" delivery, laid out
+as the portfolio's categories: Website (homepage, subpages, apps, other),
+Branding (logo, brochures & print, ad design, signage & wall art) and Social
+media.
+
+"Next project" walks the hand-built pages in the order above, then the gallery
+pages, and the last leads back to the first. `option-9.html`, Crown Point's old address, redirects to
 `crown-point.html`.
 
 ## Files
@@ -53,9 +64,11 @@ css/brand.css         the branding pages: board, logos, pieces, print, palette,
                       type, lightbox, and each client's colours
 js/app.js             title fit, reveal, lightbox, live frames, desktop/mobile view
 tools/pages.py        writes every page from one shell
+tools/projects.json   the gallery pages: lane, type, client and images
 tools/embed_build.py  bundles a project's build and embeds it in its page
 assets/<project>/site/   the images, fonts and video each embedded build uses
 assets/brand/<project>/  the logos, pieces and photographs the branding pages show
+assets/projects/<page>/  the images of each gallery page, as delivered
 DESIGN.md             the design contract: tokens, type, primitives, motion
 ```
 
@@ -151,7 +164,9 @@ to `main` and the site rebuilds.
 ## Making a page for another project
 
 1. Add the page to `WEB` or `BRAND` in `tools/pages.py`, in the place it should
-   take in the "Next project" order.
+   take in the "Next project" order — or, for a project delivered as images,
+   add an entry to `tools/projects.json` and its images under
+   `assets/projects/<page>/`.
 2. For a website, embed its build (below), then run `python3 tools/pages.py`.
 3. Add the project to the main portfolio: a folder under `portfolio-iwc/works/`
    with its `project.json` and its `thumbnail/` (see that repo's README).
